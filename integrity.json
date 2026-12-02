@@ -808,5 +808,485 @@
   "radio": 274,
   "tps": 85,
   "sats": 3
+ },
+ "90001": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 720912,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90002": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 720912,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90003": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 786448,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90004": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 786448,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90005": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 589840,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90006": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 589840,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90007": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 524304,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90008": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 524304,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90009": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 589844,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90010": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 589844,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90011": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 720916,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90012": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 720916,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90013": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 786444,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90014": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 786444,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90015": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 4194304,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90016": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 4194304,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90017": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 4194304,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90018": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 4194304,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90019": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 168584,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90020": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 176648,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90021": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 169580,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90022": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 177700,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90023": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 147356,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90024": {
+  "status": "unparsed",
+  "note": "نوع غير معروف للتطبيق (ملف قنوات مونتاج من ميديا فاير)",
+  "size": 153908,
+  "kind": "unknown",
+  "tv": -1,
+  "radio": -1,
+  "tps": -1,
+  "sats": -1
+ },
+ "90025": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 498840,
+  "kind": "sunplus",
+  "tv": 4743,
+  "radio": 111,
+  "tps": 868,
+  "sats": 44
+ },
+ "90026": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 521508,
+  "kind": "sunplus",
+  "tv": 4940,
+  "radio": 137,
+  "tps": 902,
+  "sats": 45
+ },
+ "90027": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 87648,
+  "kind": "sunplus",
+  "tv": 747,
+  "radio": 111,
+  "tps": 145,
+  "sats": 1
+ },
+ "90028": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 91680,
+  "kind": "sunplus",
+  "tv": 763,
+  "radio": 137,
+  "tps": 145,
+  "sats": 1
+ },
+ "90029": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 518256,
+  "kind": "sunplus",
+  "tv": 4743,
+  "radio": 111,
+  "tps": 868,
+  "sats": 44
+ },
+ "90030": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 541816,
+  "kind": "sunplus",
+  "tv": 4940,
+  "radio": 137,
+  "tps": 902,
+  "sats": 45
+ },
+ "90031": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 91080,
+  "kind": "sunplus",
+  "tv": 747,
+  "radio": 111,
+  "tps": 145,
+  "sats": 1
+ },
+ "90032": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 95280,
+  "kind": "sunplus",
+  "tv": 763,
+  "radio": 137,
+  "tps": 145,
+  "sats": 1
+ },
+ "90033": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 537672,
+  "kind": "sunplus",
+  "tv": 4743,
+  "radio": 111,
+  "tps": 868,
+  "sats": 44
+ },
+ "90034": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 562124,
+  "kind": "sunplus",
+  "tv": 4940,
+  "radio": 137,
+  "tps": 902,
+  "sats": 45
+ },
+ "90035": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 94512,
+  "kind": "sunplus",
+  "tv": 747,
+  "radio": 111,
+  "tps": 145,
+  "sats": 1
+ },
+ "90036": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 98880,
+  "kind": "sunplus",
+  "tv": 763,
+  "radio": 137,
+  "tps": 145,
+  "sats": 1
+ },
+ "90037": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 615336,
+  "kind": "sunplus",
+  "tv": 4743,
+  "radio": 111,
+  "tps": 868,
+  "sats": 44
+ },
+ "90038": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 643356,
+  "kind": "sunplus",
+  "tv": 4940,
+  "radio": 137,
+  "tps": 902,
+  "sats": 45
+ },
+ "90039": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 108240,
+  "kind": "sunplus",
+  "tv": 747,
+  "radio": 111,
+  "tps": 145,
+  "sats": 1
+ },
+ "90040": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 113280,
+  "kind": "sunplus",
+  "tv": 763,
+  "radio": 137,
+  "tps": 145,
+  "sats": 1
+ },
+ "90041": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 456536,
+  "kind": "sunplus",
+  "tv": 4743,
+  "radio": 111,
+  "tps": 868,
+  "sats": 44
+ },
+ "90042": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 477284,
+  "kind": "sunplus",
+  "tv": 4940,
+  "radio": 137,
+  "tps": 902,
+  "sats": 45
+ },
+ "90043": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 80204,
+  "kind": "sunplus",
+  "tv": 747,
+  "radio": 111,
+  "tps": 145,
+  "sats": 1
+ },
+ "90044": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 83900,
+  "kind": "sunplus",
+  "tv": 763,
+  "radio": 137,
+  "tps": 145,
+  "sats": 1
+ },
+ "90045": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 475952,
+  "kind": "sunplus",
+  "tv": 4743,
+  "radio": 111,
+  "tps": 868,
+  "sats": 44
+ },
+ "90046": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 497592,
+  "kind": "sunplus",
+  "tv": 4940,
+  "radio": 137,
+  "tps": 902,
+  "sats": 45
+ },
+ "90047": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 83636,
+  "kind": "sunplus",
+  "tv": 747,
+  "radio": 111,
+  "tps": 145,
+  "sats": 1
+ },
+ "90048": {
+  "status": "ok",
+  "note": "ملف قنوات Sunplus db15 سليم (من ميديا فاير)",
+  "size": 87500,
+  "kind": "sunplus",
+  "tv": 763,
+  "radio": 137,
+  "tps": 145,
+  "sats": 1
  }
 }

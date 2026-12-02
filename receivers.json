@@ -51565,5 +51565,815 @@
   ],
   "img": "images/532.webp",
   "img_src": "https://masrawysat.com/uploads/receivers/images/1796232674_254a0ac566.jpg"
+ },
+ "9001": {
+  "name": "مونتاج - Astra 10300Z Ace",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90001,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 720912,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "1010706c9852db8434c41ab3e43c65451b338e1f3f05ae27077ba2ec443f72ed",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90002,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 720912,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "af5a22d87d111565ca636c8cb0250352217d6d62ff6ef0450cb5e90c34c5fb57",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9002": {
+  "name": "مونتاج - ASTRA ACE",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90003,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 786448,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "edaa77c4178f23ccd33410275eefbc25d40ab7282dbfbaed46fc85f52d52e0cf",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90004,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 786448,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "2f8f113c6d8579ffc819e9be7e162966ccc82cb8de03d2c2ee7dfc6e4127e07b",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9003": {
+  "name": "مونتاج - HCS80011S0-B-V2",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90005,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 589840,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "2eaa54b6a77513962fc9b10c339f7a5693f2bb58807ad551ca6aa9c51c9391fd",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90006,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 589840,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "448fd9e5fa851ed62c68aa0291c1ccfe5e87e3470b0b36cc3907fd1138f941df",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9004": {
+  "name": "مونتاج - HCS80011S0-B-V3",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90007,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 524304,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "32dc24b7354a80b05e1166a805489c90affc4791898ca404a3fcf04a83a21e9d",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90008,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 524304,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "b44699e9578398feb65c66bef6fca330e5de538702ddad2ddcc96e496bca007f",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9005": {
+  "name": "مونتاج - HCS80011S1-A-V4_V6",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90009,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 589844,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "e8ff364148a3603d8e9c33f03ee03a5532ea0194c13302a91d07c6b97cb772a3",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90010,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 589844,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "1fb5388296539d68dff67fea5aa80a093d7be120075170a77dfac8e1dda76ceb",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9006": {
+  "name": "مونتاج - HCS80011S1-A-V6_M16",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90011,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 720916,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "999ea17f886601c4b18fb3ce10a26288369c2bd356c5a6018013def1c94ee71f",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90012,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 720916,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "a8dcede07141d7da63f2eb8059eb8319d632291d6b0a3779439c27ec4e2f8537",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9007": {
+  "name": "مونتاج - HSB020",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90013,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 786444,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "f3ffb1087aeb6549470e7f302662c428bff9b35caccd889813a69e2afd80ff65",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90014,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 786444,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "c8bf084e8eed48536cc77b7b66866af48cf059e3d21c6fb4c8c6d4f88abbc05f",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9008": {
+  "name": "مونتاج - K0S",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90015,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "d55d1a51fe587ec64bbb50abcbb61a952fc340b53853c3bfcffc8d5eb375f4e6",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90016,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "2ff29bc572149891b7ea4d646f1e2de46c1152126231d9efad065b1b545cd3ae",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9009": {
+  "name": "مونتاج - K5S",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90017,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "8ce9a2b5bb37d00a2a29aa15f7b03808e1deb6de7db7912131c941c854a616ec",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90018,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "ef3a92d43510ee795cfabb14076c32ca9db1a4461ccc33133ebdc4b98445228e",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9010": {
+  "name": "مونتاج - Montage 90% (عام)",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90019,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 168584,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "8142f10150ba75601b2dea71da39886106add47f887555d46a4b2395e94976eb",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90020,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 176648,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "80e913d325b129678474063edf8b29596e9b31c5849d860c4a700fa376f37b52",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9011": {
+  "name": "مونتاج - SHB 1032",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90021,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 169580,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "919cff51e31208989705ceea1319c55f2127736a2a2f8d3f01c7cf9194597eb6",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90022,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 177700,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "72796cf9a40256fe4c8af0122e7168b47973d4bf71b841c2acb2cd01b203381f",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9012": {
+  "name": "مونتاج - SHB 133",
+  "chips": [
+   "معالج Montage",
+   "ملف بوردة - ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90023,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 147356,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "1a83a95e8704d0998c81be1c8266c410b5236aa8f1bd6116c5bf54bf4d42e102",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90024,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 153908,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "6907e2b5519da28b734336dc466244fa2575d2c331135a25802e9e54ab85a7c2",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9013": {
+  "name": "مالتى ستريم 1",
+  "chips": [
+   "معالج Sunplus مالتى ستريم",
+   "ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90025,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 498840,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "38724eba436181f2c060a6f054fb1f0482f184d43583fef3d61ac7f150829fe7",
+    "status": "ok"
+   },
+   {
+    "id": 90026,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 521508,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "814490ae1b6caf02fbb49d2f4b40377fe745a992ede6393936a2823eed4d6520",
+    "status": "ok"
+   },
+   {
+    "id": 90027,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 87648,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "59a8733cc0a40846e59e6a00d933c3c194437b80629e9a51bddd9a36de5901dd",
+    "status": "ok"
+   },
+   {
+    "id": 90028,
+    "language": "en",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 91680,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "692ca7130d9a7de12e3b2cf1d12006b1fd69523acf45fffe6a631b49e9054f41",
+    "status": "ok"
+   }
+  ]
+ },
+ "9014": {
+  "name": "مالتى ستريم 2",
+  "chips": [
+   "معالج Sunplus مالتى ستريم",
+   "ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90029,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 518256,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "dfc50f5bc02b38c5aa27b8be83325a27b6bfad07006958f477627a0ba1c365f9",
+    "status": "ok"
+   },
+   {
+    "id": 90030,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 541816,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "cbaf10e5f5bea923717d84a3329b4d6db93a4ad24a17cdce8be6deba5375b1d6",
+    "status": "ok"
+   },
+   {
+    "id": 90031,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 91080,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "45d3a50cdc89b6ed682aaec775a629ccc18b3c751f1767b2675bd29dcb85ceb5",
+    "status": "ok"
+   },
+   {
+    "id": 90032,
+    "language": "en",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 95280,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "0bbeed887289b2e3c7cb5a204aecd571eb5a9cb61dc637e0531a49b2bf939c9b",
+    "status": "ok"
+   }
+  ]
+ },
+ "9015": {
+  "name": "مالتى ستريم 3",
+  "chips": [
+   "معالج Sunplus مالتى ستريم",
+   "ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90033,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 537672,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "813767ce61f934887291ca394bd501c5b23e735ba038b63b30564145eb83e524",
+    "status": "ok"
+   },
+   {
+    "id": 90034,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 562124,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "4b3b839e48d07033dc6cba0aa752f3faab8dd43f1b6d68a0ba7c4f3161e9854d",
+    "status": "ok"
+   },
+   {
+    "id": 90035,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 94512,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "3f5867702492e592d70ecc79050aa211d100f58604eca280b327c31a403a5734",
+    "status": "ok"
+   },
+   {
+    "id": 90036,
+    "language": "en",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 98880,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "753e802c84bd6443d50f7e4d4c2bc079319b535b27f7423d01e5613e329ca6f7",
+    "status": "ok"
+   }
+  ]
+ },
+ "9016": {
+  "name": "مالتى ستريم 4",
+  "chips": [
+   "معالج Sunplus مالتى ستريم",
+   "ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90037,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 615336,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "2fbb54b1e89684f3452fc2d82087ede28ee091845995f42588c2eefa8002dc47",
+    "status": "ok"
+   },
+   {
+    "id": 90038,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 643356,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "b77bc20e9a74bb61a42fbb0d43bb6f6c39665d31fb15056cf6fa34c654281962",
+    "status": "ok"
+   },
+   {
+    "id": 90039,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 108240,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "f5d6211bd3cbe58c5fe60420ed6c67f201919d2197d8e8c72bf9338bb0ca59b5",
+    "status": "ok"
+   },
+   {
+    "id": 90040,
+    "language": "en",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 113280,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "cbd9508e903eaacb402a7f83506c4d02ea1a27f743c4d80d438b94094552a85e",
+    "status": "ok"
+   }
+  ]
+ },
+ "9017": {
+  "name": "فانيلا HSP V1",
+  "chips": [
+   "معالج فانيلا HSP",
+   "ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90041,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 456536,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "7b490f33cf4353f5d9e678c7468dfd1ed1dcebc1701b7cdab0c85abc3f36a89c",
+    "status": "ok"
+   },
+   {
+    "id": 90042,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 477284,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "9c9a63fc4cf18d7d3f1810be18e67140571f055d426183accf45805c30c79a66",
+    "status": "ok"
+   },
+   {
+    "id": 90043,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 80204,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "2682d72e5c3b4115925cc03f7d547ad93b9f5bb8757a2b47f902cc359a78a476",
+    "status": "ok"
+   },
+   {
+    "id": 90044,
+    "language": "en",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 83900,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "6a4acbaea2b4fdce8e252f71d8c9dd32b1e7e3e69918c8d28bfc7cb2ef76aa5f",
+    "status": "ok"
+   }
+  ]
+ },
+ "9018": {
+  "name": "فانيلا HSP V2",
+  "chips": [
+   "معالج فانيلا HSP",
+   "ميديا فاير"
+  ],
+  "files": [
+   {
+    "id": 90045,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 475952,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "9c87a6d947168d738f69ae88d322fdcaf1d3c968f3c5f735abba7faf9856da7b",
+    "status": "ok"
+   },
+   {
+    "id": 90046,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 497592,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "18a75c776b9fc3b99348485f4bd10897e9d132bb8e2254587d12786e73129db4",
+    "status": "ok"
+   },
+   {
+    "id": 90047,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 83636,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "95fc65292c154796e3611a3bfa7f3a4db11ea65b0b93182a8e034e1e8f0ec651",
+    "status": "ok"
+   },
+   {
+    "id": 90048,
+    "language": "en",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 87500,
+    "w": "ميديا فاير",
+    "d": "2026/12/02",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "4dbc430dbc870894a3457068762e03aee499416624e593d2c6697eb31c9c0ec9",
+    "status": "ok"
+   }
+  ]
  }
 }
