@@ -42971,7 +42971,64 @@
    "معالج Montage HMS051S3-A",
    "بوردة HMS051S3-A    2015.08.03"
   ],
-  "files": []
+  "files": [
+   {
+    "id": 316,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "other",
+    "size": 247708,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "5d850c3037464ddd4b1a6c245a3969fc07490da1a2a89906e105c15b9fe0fa8b",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 317,
+    "language": "en",
+    "religion": "christian",
+    "sats": "other",
+    "size": 248284,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "748f5f144f1223d22a1d3ca3b6bf442109c5c4e248400ba2757f4fdd6a75373b",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 318,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 248284,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "e07c27fe86f0d2ca3819d147fc81351dae1fb645a6eff68e7879ceb3130a1f37",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 319,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "other",
+    "size": 247708,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "fcd98bfc2cdec3b95bf88284830ef03d07cd52f13401f683904ec9c47ffc975f",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
  },
  "444": {
   "name": "ريسيفر دانسات NADCO NC44R",
@@ -51609,30 +51666,58 @@
   ],
   "files": [
    {
-    "id": 90003,
+    "id": 311,
     "language": "ar",
-    "religion": "none",
+    "religion": "islamic",
     "sats": "other",
     "size": 786448,
-    "w": "",
-    "d": "2026/12/02",
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "edaa77c4178f23ccd33410275eefbc25d40ab7282dbfbaed46fc85f52d52e0cf",
+    "sha": "c33f452c7e303f4fa300099eb0680849241297b7447511ce51c75bceb774e400",
     "status": "unparsed",
     "tag": "unverified"
    },
    {
-    "id": 90004,
-    "language": "en",
-    "religion": "none",
+    "id": 312,
+    "language": "ar",
+    "religion": "christian",
     "sats": "other",
     "size": 786448,
-    "w": "",
-    "d": "2026/12/02",
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "2f8f113c6d8579ffc819e9be7e162966ccc82cb8de03d2c2ee7dfc6e4127e07b",
+    "sha": "5129c2a375c6f910e9776176fbd8ef050084781840d67ac7001bc3f5e65cc688",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 309,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "other",
+    "size": 786448,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "a1ffab08108c94c1014c3596eb3bc5dfda984b3addd32eff339ba05bef990634",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 310,
+    "language": "en",
+    "religion": "christian",
+    "sats": "other",
+    "size": 786448,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "6fd8537d9c9a95a3f54fa691b0d9e47434c5d8d7d7a0e8335946e1f1bde659e9",
     "status": "unparsed",
     "tag": "unverified"
    }
@@ -51827,30 +51912,30 @@
   ],
   "files": [
    {
-    "id": 90015,
+    "id": 334,
     "language": "ar",
     "religion": "none",
     "sats": "other",
     "size": 4194304,
-    "w": "",
-    "d": "2026/12/02",
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "d55d1a51fe587ec64bbb50abcbb61a952fc340b53853c3bfcffc8d5eb375f4e6",
+    "sha": "3bbf3d49f837bd7bc775985356550316590ca30c41dd9d1836ab384e6bf69f74",
     "status": "unparsed",
     "tag": "unverified"
    },
    {
-    "id": 90016,
+    "id": 335,
     "language": "en",
     "religion": "none",
     "sats": "other",
     "size": 4194304,
-    "w": "",
-    "d": "2026/12/02",
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "2ff29bc572149891b7ea4d646f1e2de46c1152126231d9efad065b1b545cd3ae",
+    "sha": "14deae1ca24d9564f1f0e4307143991c702850a7df95333280657e19ca716fd4",
     "status": "unparsed",
     "tag": "unverified"
    }
@@ -51877,16 +51962,16 @@
     "tag": "unverified"
    },
    {
-    "id": 90018,
+    "id": 339,
     "language": "en",
     "religion": "none",
     "sats": "other",
     "size": 4194304,
-    "w": "",
-    "d": "2026/12/02",
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "ef3a92d43510ee795cfabb14076c32ca9db1a4461ccc33133ebdc4b98445228e",
+    "sha": "a5d2d41354a4b51089b4cb5f4ce13cabc0df2568c158bdc4fb7d03706061c643",
     "status": "unparsed",
     "tag": "unverified"
    }
@@ -51935,30 +52020,58 @@
   ],
   "files": [
    {
-    "id": 90021,
+    "id": 324,
     "language": "ar",
-    "religion": "none",
+    "religion": "islamic",
     "sats": "other",
-    "size": 169580,
-    "w": "",
-    "d": "2026/12/02",
+    "size": 280060,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "919cff51e31208989705ceea1319c55f2127736a2a2f8d3f01c7cf9194597eb6",
+    "sha": "d917d79a52f419c58324879bf38b054f42f432d490562db3b627020a140d1e4b",
     "status": "unparsed",
     "tag": "unverified"
    },
    {
-    "id": 90022,
-    "language": "en",
-    "religion": "none",
+    "id": 331,
+    "language": "ar",
+    "religion": "christian",
     "sats": "other",
-    "size": 177700,
-    "w": "",
-    "d": "2026/12/02",
+    "size": 282172,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "72796cf9a40256fe4c8af0122e7168b47973d4bf71b841c2acb2cd01b203381f",
+    "sha": "f0174b2839b2f525f0fd45e95f17360246e2097a60f289eb4681c76f9d93d597",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 323,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "other",
+    "size": 280048,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "701cc93cc6abb580fae8ceb819150785989bd3b4f50ad3e3a28fb9cadc9cff1a",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 330,
+    "language": "en",
+    "religion": "christian",
+    "sats": "other",
+    "size": 282544,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "ea7cf34057c995d53ad09febda30d95cd6c950a8fe631cf4df1628c664f800eb",
     "status": "unparsed",
     "tag": "unverified"
    }
@@ -51971,30 +52084,58 @@
   ],
   "files": [
    {
-    "id": 90023,
+    "id": 326,
     "language": "ar",
-    "religion": "none",
+    "religion": "islamic",
     "sats": "other",
-    "size": 147356,
-    "w": "",
-    "d": "2026/12/02",
+    "size": 181436,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "1a83a95e8704d0998c81be1c8266c410b5236aa8f1bd6116c5bf54bf4d42e102",
+    "sha": "7b7c3010db6ebe70463b0fe10e53a70ec99ea8af369083a1d424681bd9ab96a0",
     "status": "unparsed",
     "tag": "unverified"
    },
    {
-    "id": 90024,
-    "language": "en",
-    "religion": "none",
+    "id": 333,
+    "language": "ar",
+    "religion": "christian",
     "sats": "other",
-    "size": 153908,
-    "w": "",
-    "d": "2026/12/02",
+    "size": 183932,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
     "tp": 0,
     "uploaded": true,
-    "sha": "6907e2b5519da28b734336dc466244fa2575d2c331135a25802e9e54ab85a7c2",
+    "sha": "29c440dacd3fb40a7df631da6823fb4cc253030aea80332345e5cd164e4689cf",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 325,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "other",
+    "size": 187208,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "c0e7a5d4e5cf696084a7eaa5f80cc436d0c122e96bfc22ded974cb35ff6c58ea",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 332,
+    "language": "en",
+    "religion": "christian",
+    "sats": "other",
+    "size": 189392,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "aa1ecd230c7daffffd3c4163eadbabfc6ab533adafb4fa6607322ca8def1aa2a",
     "status": "unparsed",
     "tag": "unverified"
    }
@@ -52357,6 +52498,236 @@
     "uploaded": true,
     "sha": "4dbc430dbc870894a3457068762e03aee499416624e593d2c6697eb31c9c0ec9",
     "status": "ok"
+   }
+  ]
+ },
+ "9019": {
+  "name": "مونتاج - ALL MONTAGE (عام)",
+  "chips": [
+   "معالج Montage"
+  ],
+  "files": [
+   {
+    "id": 322,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "other",
+    "size": 212176,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "afce6332c2b41c2462f5889f301cf530e2944542b6491a105b262dffd4276785",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 329,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "other",
+    "size": 214864,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "87f40843bba9d74ccf464167b7eb439a8841876283890d97aa5d4a5325c460dd",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 321,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "other",
+    "size": 220048,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "f60df859b9299bfd0e9ce8194dbf4066e3455407a03c4cc03d965b9adc2fa62f",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 328,
+    "language": "en",
+    "religion": "christian",
+    "sats": "other",
+    "size": 222736,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "54b7006876a519964738f3079d212d04fbe5be9baf2de2e2ec5b82c28db5ddfb",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9020": {
+  "name": "مونتاج - استرا مونتاج",
+  "chips": [
+   "معالج Montage"
+  ],
+  "files": [
+   {
+    "id": 320,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "other",
+    "size": 330504,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "6016d89004266bdc2fb74f9e7dbec681d0cd5e6cc5476dc49c73c38789ddfa74",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9021": {
+  "name": "مونتاج - K0",
+  "chips": [
+   "معالج Montage"
+  ],
+  "files": [
+   {
+    "id": 336,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "b5b6a4edb347183695ee17aa917224ba23076b00e3b31af79740330b66d00e99",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 337,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "14deae1ca24d9564f1f0e4307143991c702850a7df95333280657e19ca716fd4",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 338,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "362d2f8f999d0b328184b535e1a26584a5ecb4d6f3cee5cd05060df78553365d",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9022": {
+  "name": "مونتاج - VS3001",
+  "chips": [
+   "معالج Montage"
+  ],
+  "files": [
+   {
+    "id": 340,
+    "language": "en",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "3d56db5744797f3fabfc802b5bd716201405a6a9625e5f9fe3c3e384366f6850",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9023": {
+  "name": "ترومان 1000 SBD03 (فلاشة كاملة)",
+  "chips": [
+   "فلاشة كاملة 16 ميجا"
+  ],
+  "files": [
+   {
+    "id": 327,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 16777216,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "b89b1464d0cca215cad65ece45e66181ede92757b6a075fb8f48b97e5e404052",
+    "status": "unparsed",
+    "tag": "flash"
+   }
+  ]
+ },
+ "9024": {
+  "name": "قواعد قنوات BOUTQ (Twin DB)",
+  "chips": [
+   "قاعدة قنوات Twin DB"
+  ],
+  "files": [
+   {
+    "id": 314,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 212992,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "aaae892cab54c665ca8787d30fddaf6f4818489b6d39413ebffe9bc1af1eb550",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 315,
+    "language": "en",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 180224,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "8662236e43c02fc9db21b4122127d1fd4d8e9b1d34df69859da1fade1708c03b",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 313,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 684032,
+    "w": "كريم السماحى",
+    "d": "2026/11/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "9eeda583c8562463284f9065a1190bff489e0b30bdf8b5253332afd4fbe0422e",
+    "status": "unparsed",
+    "tag": "unverified"
    }
   ]
  }
