@@ -136,7 +136,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/1.webp",
+  "img_src": "https://prod-fastly.rayashop.com/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/v/d/vdiosa6bp1en24nvys5x_ibuwbthgtgnbumiv.jpg"
  },
  "2": {
   "name": "ريسيفر كيوماكس H2 XRD PLUS",
@@ -201,7 +203,9 @@
     "status": "suspicious",
     "tag": "flash"
    }
-  ]
+  ],
+  "img": "images/2.webp",
+  "img_src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0Zbw8i42Rf2yqu-A5HMys5Sxb4r_Et7m9APEYqSVOoFp9bHjSMRFOrjeJ75-7fq8_rjJQweXFRTz5NQosCFPYd3LzaSG9FE13CaJKysgHooOVK3dd9-PndivLMo182A9HKuSLuy4YN6dD6RIp_HTHADV_vTC81ajZX-puVewc-ZTC4FPW4Zx2pXFWVw/w1280-h720-p-k-no-nu/qmax-h2-xrd-plus.jpg"
  },
  "3": {
   "name": "ريسيفر سيناتور S4040 V2",
@@ -436,7 +440,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/3.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761508088_4040%20V2.JPEG"
  },
  "4": {
   "name": "ريسيفر سيناتور S3030",
@@ -671,7 +677,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/4.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761509478_476226203_1019963260150281_1382968979902669594_n.jpg"
  },
  "5": {
   "name": "ريسيفر سيناتور 666 PRO",
@@ -812,7 +820,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/5.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761510359_666%20PRO.jpg"
  },
  "6": {
   "name": "ريسيفر ليفيل G9",
@@ -1046,7 +1056,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/6.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761511693_G9.jpg"
  },
  "7": {
   "name": "ريسيفر ون شوت G8W",
@@ -1725,7 +1737,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/10.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761513667_image.png"
  },
  "11": {
   "name": "ريسيفر ستارنت TWIN 4000 PLUS",
@@ -2014,7 +2028,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/13.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761563685_IMG_0672.jpg"
  },
  "14": {
   "name": "ريسيفر ستارنت PREMIER",
@@ -2154,7 +2170,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/14.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761563986_IMG-20250729-WA0088.jpg.webp"
  },
  "15": {
   "name": "ريسيفر سكوب S EVO",
@@ -2294,7 +2312,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/15.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761577262_ايفو.jpg"
  },
  "16": {
   "name": "ريسيفر نوفا PREMIER",
@@ -2442,7 +2462,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/17.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761578515_تربو.jpeg"
  },
  "18": {
   "name": "ريسيفر ترومان TM-G200",
@@ -2582,7 +2604,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/18.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761579269_G200.jpg"
  },
  "19": {
   "name": "ريسيفر ترومان TM-I WORLD PRO",
@@ -2722,7 +2746,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/19.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761579539_I%20WORLD%20PRO.jpg"
  },
  "20": {
   "name": "ريسيفر ترومان TM-9K",
@@ -2861,7 +2887,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/20.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761579683_9K.jpg"
  },
  "21": {
   "name": "ريسيفر ترومان AN-38",
@@ -2975,7 +3003,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/21.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761580198_AN-38.jpg"
  },
  "22": {
   "name": "ريسيفر ترومان TM-SMART",
@@ -3114,7 +3144,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/22.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761580623_TM-SMART.jpg"
  },
  "23": {
   "name": "ريسيفر ترومان TM-V55",
@@ -3227,7 +3259,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/23.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761580728_tm%20v55.jpg"
  },
  "24": {
   "name": "ريسيفر ترومان TM-2020",
@@ -3366,7 +3400,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/24.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761580874_2020.jpg"
  },
  "25": {
   "name": "ريسيفر ترومان 333 HD MINI",
@@ -3479,7 +3515,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/25.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761581109_Giftbox-333%20HD%20MINI(1).png"
  },
  "26": {
   "name": "ريسيفر ترومان TM-HERO",
@@ -3618,7 +3656,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/26.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761581251_TM-HERO.jpg"
  },
  "27": {
   "name": "ريسيفر ترومان TM-5050+ PLUS",
@@ -3811,7 +3851,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/34.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761667631_M9.jpg"
  },
  "35": {
   "name": "ريسيفر ليفيل M3",
@@ -3951,7 +3993,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/35.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761667965_M3.jpg"
  },
  "36": {
   "name": "ريسيفر ليفيل M4",
@@ -4091,7 +4135,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/36.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1761668115_M4.jpg"
  },
  "37": {
   "name": "ريسيفر ليفيل i30 Voice",
@@ -4381,7 +4427,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/44.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762012550_1000117774_1758988201548.png"
  },
  "45": {
   "name": "ريسيفر سيناتور PLATINUM P2",
@@ -4615,7 +4663,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/45.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762014538_P2.jpg"
  },
  "46": {
   "name": "ريسيفر ستارنت Snap",
@@ -4779,7 +4829,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/49.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762167009_Capture.png"
  },
  "50": {
   "name": "ريسيفر هايبر ALMASA",
@@ -4919,7 +4971,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/50.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762167499_unnamed-file-9-1.jpg"
  },
  "51": {
   "name": "ريسيفر هايبر X6 PRO",
@@ -5059,7 +5113,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/51.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762169098_X6.webp"
  },
  "52": {
   "name": "ريسيفر جوست BLACK",
@@ -5199,7 +5255,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/52.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762170773_BLACK.webp"
  },
  "53": {
   "name": "ريسيفر سيناتور CAPTAIN Q2",
@@ -5347,7 +5405,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/54.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762178157_2030.jpg"
  },
  "55": {
   "name": "ريسيفر جوكر 2020",
@@ -5580,7 +5640,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/55.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762178172_2020.jpg"
  },
  "56": {
   "name": "ريسيفر جوكر XMAX",
@@ -5814,7 +5876,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/56.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762178558_XMAX.png"
  },
  "57": {
   "name": "ريسيفر سكوب S-MINI",
@@ -5954,7 +6018,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/57.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762178830_s.webp"
  },
  "58": {
   "name": "ريسيفر جوكر 7070",
@@ -6068,7 +6134,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/58.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762178906_7070.jpg"
  },
  "59": {
   "name": "ريسيفر اريون E10",
@@ -6207,7 +6275,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/59.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762179247_E10.webp"
  },
  "60": {
   "name": "ريسيفر جوكر 7070 PLUS",
@@ -6321,7 +6391,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/60.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762179283_7070%20PLUS.jpg"
  },
  "61": {
   "name": "ريسيفر بانوراما H2 MINI HV",
@@ -6460,7 +6532,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/61.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762179524_1.webp"
  },
  "62": {
   "name": "ريسيفر جوكر BOOM!",
@@ -6607,7 +6681,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/63.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762179903_3.webp"
  },
  "64": {
   "name": "ريسيفر جوكر BOOM PRO",
@@ -6790,7 +6866,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/69.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762185875_H7.jpg"
  },
  "70": {
   "name": "ريسيفر دريمر H10",
@@ -6930,7 +7008,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/70.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762186527_H10.jpg"
  },
  "71": {
   "name": "ريسيفر تايجر X2",
@@ -7069,7 +7149,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/71.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762202326_X2.jpg"
  },
  "72": {
   "name": "ريسيفر تايجر X6",
@@ -7208,7 +7290,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/72.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762202913_8.webp"
  },
  "73": {
   "name": "ريسيفر تايجر GR2",
@@ -7452,7 +7536,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/74.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762204474_902902902.webp"
  },
  "75": {
   "name": "ريسيفر كيوماكس H6 MINI",
@@ -7825,7 +7911,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/80.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762209367_ROYAL%208000%20PRO.jpg"
  },
  "81": {
   "name": "ريسيفر سباى 11900G2 HD MINI",
@@ -7889,7 +7977,9 @@
     "status": "suspicious",
     "tag": "flash"
    }
-  ]
+  ],
+  "img": "images/81.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762209568_SPY.jpg"
  },
  "82": {
   "name": "ريسيفر سفن ستارز X1",
@@ -8029,7 +8119,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/82.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762209903_61qP68vhODL._AC_SL1280_.jpg"
  },
  "83": {
   "name": "ريسيفر سفن ستارز 7700 PLUS",
@@ -8358,7 +8450,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/113.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762362495_9500%20PRO.JPEG"
  },
  "114": {
   "name": "ريسيفر جروهى 9900 ULTRA",
@@ -8498,7 +8592,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/114.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762362806_9900%20ULTRA.JPEG"
  },
  "115": {
   "name": "ريسيفر بين سبورت 1000S",
@@ -8653,7 +8749,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/118.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762476353_٢٠٢٥١١٠٧_٠٢٣٠٥٨.jpg"
  },
  "119": {
   "name": "ريسيفر مارفيل Iron Pro",
@@ -8808,7 +8906,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/122.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1762785756_41Md2ghqCvL._SL500_._AC_SL500_.jpg"
  },
  "123": {
   "name": "ريسيفر ستارنت rocket",
@@ -8981,7 +9081,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/132.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763247711_41Dp7jyF+nL._AC_.jpg"
  },
  "133": {
   "name": "ريسيفر سكوب S COMBO",
@@ -9124,7 +9226,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/134.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763291755_IMG_20250508_135031_482.jpg"
  },
  "135": {
   "name": "ريسيفر سبايدر X6 2024",
@@ -9262,7 +9366,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/135.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763291851_IMG_20250508_135141_222.jpg"
  },
  "136": {
   "name": "ريسيفر سبايدر X6 2025",
@@ -9400,7 +9506,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/136.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763291893_IMG_20250508_135225_442.jpg"
  },
  "137": {
   "name": "ريسيفر سبايدر X8 2024",
@@ -9538,7 +9646,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/137.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763292429_IMG_20250508_135251_955.jpg"
  },
  "138": {
   "name": "ريسيفر سبايدر X8 2025",
@@ -9676,7 +9786,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/138.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763292478_IMG_20250508_135402_609.jpg"
  },
  "139": {
   "name": "ريسيفر سبايدر X10 2024",
@@ -9919,7 +10031,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/141.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763323990_17623705621000057118.jpg"
  },
  "142": {
   "name": "ريسيفر ستارنت STAR NET TANGO",
@@ -10152,7 +10266,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/142.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763328010_175843274014921.jpg"
  },
  "143": {
   "name": "ريسيفر ستارنت STAR NET GOLD",
@@ -10385,7 +10501,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/143.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763328097_175843274023133.jpg"
  },
  "145": {
   "name": "ريسيفر تايجر ONE MILLION",
@@ -10559,7 +10677,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/150.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763375481_image.png"
  },
  "151": {
   "name": "ريسيفر هايبر x8 pro",
@@ -10698,7 +10818,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/151.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763375640_image%20x8.png"
  },
  "152": {
   "name": "ريسيفر هايبر X9 Plus",
@@ -10844,7 +10966,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/153.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763376067_x10.jpg"
  },
  "156": {
   "name": "ريسيفر ستارنت Goldenstar 10000",
@@ -10983,7 +11107,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/156.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763377644_469227334_1003651871524424_6647018188593502376_n.jpg"
  },
  "157": {
   "name": "ريسيفر هامر 10000",
@@ -11122,7 +11248,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/157.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763377756_469227334_1003651871524424_6647018188593502376_n.jpg"
  },
  "158": {
   "name": "ريسيفر ستارنت B999",
@@ -11261,7 +11389,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/158.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763378020_999.jpg"
  },
  "159": {
   "name": "ريسيفر كينج ستار 888H1",
@@ -11487,7 +11617,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/160.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763378729_51D-ku16pTL._AC_.jpg"
  },
  "161": {
   "name": "ريسيفر رويال 5050",
@@ -11626,7 +11758,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/161.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763386032_61JvE8Cv9+L._AC_SL1079_.jpg"
  },
  "162": {
   "name": "ريسيفر ميديا ستار 2525 Forever",
@@ -11859,7 +11993,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/162.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763388902_MEDIASTAR-MS-MINI-2525-FOREVER.jpg"
  },
  "163": {
   "name": "ريسيفر ميديا ستار 2727 Forever",
@@ -12092,7 +12228,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/163.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763389045_MEDIASTAR-MS-MINI-2727-FOREVER.jpg"
  },
  "164": {
   "name": "ريسيفر برافو B600 Ultra",
@@ -12231,7 +12369,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/164.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763419727_17634151786512769010668439249396.jpg"
  },
  "165": {
   "name": "ريسيفر توب مان T500 SUPER",
@@ -12370,7 +12510,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/165.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763419915_17634146491042933223653451514990.jpg"
  },
  "166": {
   "name": "ريسيفر فينوس 7700 GOLD",
@@ -12509,7 +12651,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/166.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763420193_17634149654712785498449460769689.jpg"
  },
  "167": {
   "name": "ريسيفر فيرو V9 PRO",
@@ -12648,7 +12792,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/167.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763420343_17634148704342949974067904082005.jpg"
  },
  "168": {
   "name": "ريسيفر إكس تيك x-tech box 770",
@@ -12760,7 +12906,9 @@
     "uploaded": false,
     "status": "unavailable"
    }
-  ]
+  ],
+  "img": "images/168.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763465637_42415_900-w500.jpeg"
  },
  "169": {
   "name": "ريسيفر انفنتى GHOST G100",
@@ -12899,7 +13047,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/169.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763501900_176349251799151.jpg"
  },
  "170": {
   "name": "ريسيفر ليفيل i7",
@@ -13038,7 +13188,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/170.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763554289_1.jpg"
  },
  "173": {
   "name": "ريسيفر جوست BLUE",
@@ -13177,7 +13329,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/173.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763566441_plo.png"
  },
  "174": {
   "name": "ريسيفر جوست RED",
@@ -13316,7 +13470,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/174.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763566636_981453677.jpg"
  },
  "175": {
   "name": "ريسيفر جوست 666",
@@ -13455,7 +13611,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/175.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763567275_10511500-800x600.jpeg"
  },
  "176": {
   "name": "ريسيفر جوست 555",
@@ -13594,7 +13752,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/176.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763567448_51tAduVbAFL._AC_SL1180_.jpg"
  },
  "177": {
   "name": "ريسيفر سيزار 555",
@@ -13733,7 +13893,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/177.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763567735_1.jpg"
  },
  "178": {
   "name": "ريسيفر سيزار 666",
@@ -13872,7 +14034,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/178.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763567918_images%20(1).jpg"
  },
  "179": {
   "name": "ريسيفر وى كان 9900",
@@ -14011,7 +14175,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/179.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763645509_image.png"
  },
  "180": {
   "name": "ريسيفر ستارنت Hummer 10000",
@@ -14150,7 +14316,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/180.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763645749_61CJ4GISlTL._AC_UF350,350_QL80_.jpg"
  },
  "181": {
   "name": "ريسيفر ستارنت STAR NET 9000",
@@ -14289,7 +14457,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/181.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763645920_image.png"
  },
  "182": {
   "name": "ريسيفر تايجر T8 HIGH CLASS",
@@ -14437,7 +14607,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/184.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763738613_1.jpg"
  },
  "185": {
   "name": "ريسيفر سيناتور Prime",
@@ -14670,7 +14842,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/185.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763844176_images.jpg"
  },
  "186": {
   "name": "ريسيفر سيناتور Prime Z1",
@@ -14903,7 +15077,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/186.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1763844240_22.png"
  },
  "188": {
   "name": "ريسيفر سيناتور Elite",
@@ -15145,7 +15321,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/191.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1764242617_5153FG5TQxL._SL500_.jpg"
  },
  "192": {
   "name": "ريسيفر سيتى سات 999 GX",
@@ -15326,7 +15504,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/199.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1765977287_ترومان-ريسيفر-انترتك-entertech.jpeg"
  },
  "200": {
   "name": "ريسيفر ستارنت STARNETEDGE PRO",
@@ -15558,7 +15738,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/200.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1766401315_IMG-20250419-WA0138-1200x1697.jpg"
  },
  "202": {
   "name": "ريسيفر كينج ستار 999 gx",
@@ -15791,7 +15973,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/202.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1767181634_603915803_843089878713868_2640063775732667759_n.jpg"
  },
  "203": {
   "name": "ريسيفر جولد ستار F16",
@@ -15930,7 +16114,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/203.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1768133412_598810721_2890534477806852_6880352974414496242_n.jpg"
  },
  "204": {
   "name": "ريسيفر جولد ستار F8",
@@ -16069,7 +16255,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/204.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1768133626_598682301_858632579875855_2374717784069202411_n.jpg"
  },
  "205": {
   "name": "ريسيفر ناسا pro gold",
@@ -16208,7 +16396,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/205.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1768133930_524144455_1218941903577199_3523808261720884624_n.jpg"
  },
  "206": {
   "name": "ريسيفر استرا استر 9000hd gold",
@@ -16354,7 +16544,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/210.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795887977_e43265f9a1.jpg"
  },
  "211": {
   "name": "ريسيفر سوبر ماكس 1500D NEW",
@@ -16468,7 +16660,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/211.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795888282_f6733f9cca.jpg"
  },
  "212": {
   "name": "ريسيفر هيرشمان HD-1000 Senator",
@@ -16721,7 +16915,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/214.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795890417_14f3b9bc43.webp"
  },
  "215": {
   "name": "ريسيفر توب سات TOP LINE 999 MINI HD",
@@ -16861,7 +17057,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/215.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795891311_8d152f0666.jpg"
  },
  "216": {
   "name": "ريسيفر سونيك 999 PLUS",
@@ -17288,7 +17486,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/222.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795895255_c633c77261.jpg"
  },
  "223": {
   "name": "ريسيفر تايجر X2 الابيض",
@@ -17568,7 +17768,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/224.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795896754_f3d072b5d3.webp"
  },
  "225": {
   "name": "ريسيفر فانتوم 666",
@@ -17823,7 +18025,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/226.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795897442_a21b4ea1c8.webp"
  },
  "227": {
   "name": "ريسيفر هيرشمان GOLDMAN-HD-7500",
@@ -18076,7 +18280,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/229.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795898946_26dbe53eed.webp"
  },
  "230": {
   "name": "ريسيفر مستر اكس 555",
@@ -18216,7 +18422,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/230.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795899723_4fb5f7a63b.webp"
  },
  "231": {
   "name": "ريسيفر سيميكس 888 PLUS ELMENOUFI",
@@ -18356,7 +18564,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/231.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795899996_cbfa05dec7.webp"
  },
  "232": {
   "name": "ريسيفر سيميكس 9000",
@@ -18496,7 +18706,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/232.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795900346_ca6631b013.webp"
  },
  "233": {
   "name": "ريسيفر سيناتور 555 X1",
@@ -18636,7 +18848,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/233.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795899374_d7242e198d.webp"
  },
  "234": {
   "name": "ريسيفر توب سات TOP LINE MINI HD الابيض",
@@ -18776,7 +18990,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/234.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795900632_00620f0a2a.webp"
  },
  "235": {
   "name": "ريسيفر سوبر ماكس X6 الاسود",
@@ -18916,7 +19132,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/235.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795901026_0f7c640a2e.webp"
  },
  "236": {
   "name": "ريسيفر فوكس سات FOXY-RM-777",
@@ -18989,7 +19207,9 @@
     "status": "suspicious",
     "tag": "flash"
    }
-  ]
+  ],
+  "img": "images/237.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795902097_920fea0e67.webp"
  },
  "238": {
   "name": "ريسيفر فوكس سات FOXY-RM-888",
@@ -19137,7 +19357,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/239.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795903271_0882c531f2.webp"
  },
  "240": {
   "name": "ريسيفر نوفا N400",
@@ -19277,7 +19499,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/240.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795903028_af7ccce474.webp"
  },
  "241": {
   "name": "ريسيفر شارب ستار H6",
@@ -19417,7 +19641,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/241.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795903916_930aab8821.webp"
  },
  "242": {
   "name": "ريسيفر نو سبيك P4",
@@ -19557,7 +19783,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/242.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795904208_a74140a657.webp"
  },
  "243": {
   "name": "ريسيفر ديو 888",
@@ -19698,7 +19926,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/243.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795904910_2f37953401.jpg"
  },
  "244": {
   "name": "ريسيفر جوست PLUS الاحمر",
@@ -19847,7 +20077,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/245.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795906302_44f0206f65.jpg"
  },
  "246": {
   "name": "ريسيفر ماتريكس Y11 BLUTOOTH",
@@ -19987,7 +20219,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/246.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795906722_95f47e4a5c.webp"
  },
  "247": {
   "name": "ريسيفر هليوتيك H7700_HV_Mini",
@@ -20127,7 +20361,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/247.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795907160_68fe35c763.webp"
  },
  "248": {
   "name": "ريسيفر ستار وان 888 الأبيض",
@@ -20267,7 +20503,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/248.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795907592_167024ef71.webp"
  },
  "249": {
   "name": "ريسيفر كيماكس ALEX 999 HD",
@@ -20407,7 +20645,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/249.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795907924_48d5c8ceb7.jpg"
  },
  "250": {
   "name": "ريسيفر سوبر ماكس X5",
@@ -20547,7 +20787,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/250.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795908477_5833ae36e8.jpg"
  },
  "251": {
   "name": "ريسيفر غزال 555 MAX",
@@ -21073,7 +21315,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/254.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795911530_c2fdbedad8.webp"
  },
  "255": {
   "name": "ريسيفر فور مان 4MAN 555",
@@ -21214,7 +21458,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/255.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795911916_ff00e9aaee.webp"
  },
  "256": {
   "name": "ريسيفر دانسات GENERAL DAN GD44R",
@@ -21389,7 +21635,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/257.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795912739_151c7d77d6.webp"
  },
  "258": {
   "name": "ريسيفر هايبر X5",
@@ -21529,7 +21777,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/258.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795913170_183bb9cf9d.jpg"
  },
  "259": {
   "name": "ريسيفر سيناتور 111 Blutooth + WiFi",
@@ -21670,7 +21920,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/259.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795913770_c91c87dec7.jpg"
  },
  "260": {
   "name": "ريسيفر ديسكفرى X7 DR-555",
@@ -21950,7 +22202,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/261.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795914958_a0abec7a00.jpg"
  },
  "262": {
   "name": "ريسيفر نوفا I-AIR PRO+ 5G",
@@ -22185,7 +22439,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/262.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795916103_f51bcf7ca9.jpg"
  },
  "263": {
   "name": "ريسيفر سوبر جولد SG-555 X1",
@@ -22325,7 +22581,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/263.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795916339_c368919855.webp"
  },
  "264": {
   "name": "ريسيفر سفن ستارز 999 SUPER PLUS",
@@ -22465,7 +22723,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/264.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795926091_99f8827626.webp"
  },
  "265": {
   "name": "ريسيفر كيماكس KU MAX 999",
@@ -22508,7 +22768,9 @@
     "sha": "a6e1f798768b6499e34626e7379db4d2edeac29fce2159cc0b780a5dac8f6803",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/266.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795920677_931aaec154.jpg"
  },
  "267": {
   "name": "ريسيفر بانوراما H2 MINI X1",
@@ -22648,7 +22910,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/267.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795920913_56bba26b03.webp"
  },
  "268": {
   "name": "ريسيفر إكس تيك X PLUS - SHAHEDSAT",
@@ -22788,7 +23052,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/268.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795921314_b9d7d8077d.webp"
  },
  "269": {
   "name": "ريسيفر ميديا إكس MX-9000 TURBO",
@@ -22929,7 +23195,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/269.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795921821_f1d1e87912.jpg"
  },
  "270": {
   "name": "ريسيفر فيرو H2",
@@ -23069,7 +23337,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/270.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795922339_cca341c932.jpg"
  },
  "271": {
   "name": "ريسيفر كيوماكس Q sat K200 الازرق",
@@ -23209,7 +23479,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/271.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795922692_af249bc860.webp"
  },
  "272": {
   "name": "ريسيفر شارب ستار H5",
@@ -23349,7 +23621,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/272.webp",
+  "img_src": "http://souqkafrawy.com/wp-content/uploads/2025/05/ريسيفر-sharp-star.jpg"
  },
  "273": {
   "name": "ريسيفر شارب ستار H4",
@@ -23489,7 +23763,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/273.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795923399_155a93392b.jpg"
  },
  "274": {
   "name": "ريسيفر كينج ستار SUPER KINGS 999 PLUS",
@@ -23629,7 +23905,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/274.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795924077_9cee3604ad.webp"
  },
  "275": {
   "name": "ريسيفر كينج ستار 999 V3",
@@ -23769,7 +24047,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/275.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795924428_dd425c242b.jpg"
  },
  "276": {
   "name": "ريسيفر إكس تيك X-SONATA 111",
@@ -23909,7 +24189,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/276.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795924631_9dc96c2a63.webp"
  },
  "277": {
   "name": "ريسيفر توب مان PREMIUM",
@@ -24049,7 +24331,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/277.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795925028_9ce994cf55.jpg"
  },
  "278": {
   "name": "ريسيفر سمارت سات 999 PLUS",
@@ -24189,7 +24473,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/278.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795925473_31b482ab2a.webp"
  },
  "279": {
   "name": "ريسيفر سمارت سات 999 السماوي",
@@ -24329,7 +24615,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/279.webp",
+  "img_src": "https://api.cezma.cloud/storage/thumbnails/products/web/1758572895photo-2025-07-13-01-13-17.jpg"
  },
  "280": {
   "name": "ريسيفر بلوتو P1ST COMBO",
@@ -24477,7 +24765,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/281.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795926911_1b0372127c.jpg"
  },
  "282": {
   "name": "ريسيفر فور مان 999",
@@ -24617,7 +24907,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/282.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795923838_3e13d95fe6.webp"
  },
  "283": {
   "name": "ريسيفر ستارسات SR-9990HD",
@@ -24862,7 +25154,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/284.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795929061_1e85723317.webp"
  },
  "285": {
   "name": "ريسيفر كينج ستار 999 H2",
@@ -25158,7 +25452,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/288.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795962987_f0cf0c5d2f.jpg"
  },
  "289": {
   "name": "ريسيفر تايجر AG V1",
@@ -25298,7 +25594,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/289.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795965682_7460558d05.jpg"
  },
  "290": {
   "name": "ريسيفر جاك سات NGR-555",
@@ -25446,7 +25744,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/291.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795967612_a9fcc41f73.jpg"
  },
  "292": {
   "name": "ريسيفر جوست CAESAR 555",
@@ -25586,7 +25886,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/292.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795968367_0c20a81a84.jpg"
  },
  "293": {
   "name": "ريسيفر فيجا V-222 الأحمر",
@@ -26037,7 +26339,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/296.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795974688_0140bff742.jpg"
  },
  "297": {
   "name": "ريسيفر ليفيل Leo X1 الأسود",
@@ -26177,7 +26481,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/297.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795975692_3490d0c145.webp"
  },
  "298": {
   "name": "ريسيفر رويال 6000 Ultra",
@@ -26317,7 +26623,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/298.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795976125_a5fb9a858e.webp"
  },
  "299": {
   "name": "ريسيفر ستارنت Starnet999",
@@ -26457,7 +26765,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/299.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795976565_92490a9413.jpg"
  },
  "300": {
   "name": "ريسيفر رويال 8000 Gold Plus",
@@ -26598,7 +26908,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/300.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795976860_06e27bbd18.webp"
  },
  "301": {
   "name": "ريسيفر هامر 9900 Gold",
@@ -26739,7 +27051,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/301.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795977250_eece6047d0.jpg"
  },
  "302": {
   "name": "ريسيفر ستارنت 9000 الابيض",
@@ -26880,7 +27194,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/302.webp",
+  "img_src": "https://api.cezma.cloud/storage/thumbnails/products/web/1718552203untitled.jpg"
  },
  "303": {
   "name": "ريسيفر سبيد *",
@@ -27020,7 +27336,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/303.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795977844_3c5193e00e.jpg"
  },
  "304": {
   "name": "ريسيفر تايمر 111 4K",
@@ -27161,7 +27479,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/304.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795979935_a1f84550c1.jpg"
  },
  "305": {
   "name": "ريسيفر برافو RAVAL 666",
@@ -27301,7 +27621,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/305.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795980446_f50b8fe3bf.jpg"
  },
  "306": {
   "name": "ريسيفر برافو RAVAL 999",
@@ -27441,7 +27763,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/306.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795980908_4ffd029a09.jpg"
  },
  "307": {
   "name": "ريسيفر سيناتور A10",
@@ -27686,7 +28010,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/308.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795981743_47a1b51ef8.jpg"
  },
  "309": {
   "name": "ريسيفر سيناتور A20",
@@ -28147,7 +28473,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/313.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795984896_7ce774a0d1.jpg"
  },
  "314": {
   "name": "ريسيفر هيرشمان HD-4400 موديل الحديث",
@@ -28497,7 +28825,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/316.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795989054_c767694cd5.jpg"
  },
  "317": {
   "name": "ريسيفر سوبر ستار 888 السماوي",
@@ -28637,7 +28967,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/317.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795989297_1eae43bae1.jpg"
  },
  "318": {
   "name": "ريسيفر هامر A888",
@@ -28777,7 +29109,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/318.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795991490_6552fe27b5.jpg"
  },
  "319": {
   "name": "ريسيفر فورتيك ستار Forse HD Mini 999",
@@ -28917,7 +29251,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/319.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795990362_9e7ac0c159.jpg"
  },
  "320": {
   "name": "ريسيفر فورتيك ستار Forse HD Mini 999 الأسود",
@@ -29057,7 +29393,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/320.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795990694_207950aa16.jpg"
  },
  "321": {
   "name": "ريسيفر جوست TRAIN 555 الاسود",
@@ -29213,7 +29551,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/323.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795997794_23c8e5b666.jpg"
  },
  "324": {
   "name": "ريسيفر دانسات 999X",
@@ -29353,7 +29693,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/324.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1795998656_cc34fab4df.png"
  },
  "325": {
   "name": "ريسيفر دانسات 999X الاسود",
@@ -29493,7 +29835,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/325.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796000739_4baef091c5.png"
  },
  "326": {
   "name": "ريسيفر فري سات World Sat X999",
@@ -29633,7 +29977,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/326.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796006752_970e7b004d.jpg"
  },
  "327": {
   "name": "ريسيفر سترونج 999X",
@@ -29773,7 +30119,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/327.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796007138_dae937f6c8.jpg"
  },
  "328": {
   "name": "ريسيفر جالاكسي HD 999 PLATINUM السماوي",
@@ -29887,7 +30235,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/328.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796010169_93a71175a0.jpg"
  },
  "329": {
   "name": "ريسيفر سوبر جولد SG-6666",
@@ -30027,7 +30377,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/329.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796010849_b77a1ec32d.png"
  },
  "330": {
   "name": "ريسيفر سكاي Max 999 X الأزرق",
@@ -30167,7 +30519,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/330.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796008530_80e0269338.jpg"
  },
  "331": {
   "name": "ريسيفر سكاي Max 999 X الاحمر",
@@ -30447,7 +30801,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/332.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796007646_1a3c801848.jpg"
  },
  "333": {
   "name": "ريسيفر سوبر جولد SG-666",
@@ -30587,7 +30943,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/333.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796011806_689c81465b.png"
  },
  "334": {
   "name": "ريسيفر هيد HEVC H.265 السماوي",
@@ -30727,7 +31085,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/334.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796012615_28c869ecd0.png"
  },
  "335": {
   "name": "ريسيفر ترومان TROMAX TX 10000",
@@ -31147,7 +31507,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/337.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796014087_fa5ac6759b.jpg"
  },
  "338": {
   "name": "ريسيفر سيناتور 888 بنفسجي",
@@ -31287,7 +31649,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/338.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796014614_4e5d344119.jpg"
  },
  "339": {
   "name": "ريسيفر سيميكس CAFE 888",
@@ -31427,7 +31791,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/339.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796033054_bf4343486b.jpg"
  },
  "340": {
   "name": "ريسيفر ستار لينك 999",
@@ -31567,7 +31933,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/340.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796034140_289e00c435.jpg"
  },
  "341": {
   "name": "ريسيفر ستار لينك 777",
@@ -31952,7 +32320,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/343.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796037956_71112964b2.jpg"
  },
  "344": {
   "name": "ريسيفر ترومان TM - ISPACE",
@@ -32092,7 +32462,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/344.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796038440_77cbe9d03b.jpg"
  },
  "345": {
   "name": "ريسيفر رويال 8000 NEW",
@@ -32232,7 +32604,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/345.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796039444_2955befb97.jpg"
  },
  "346": {
   "name": "ريسيفر رووك 888",
@@ -32353,7 +32727,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/346.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796045521_717b5a7937.jpg"
  },
  "347": {
   "name": "ريسيفر باندا الاسود",
@@ -32493,7 +32869,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/347.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796046424_ffc7404f21.jpg"
  },
  "348": {
   "name": "ريسيفر رويال 100HD",
@@ -32607,7 +32985,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/348.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796047498_2288ee44f0.jpg"
  },
  "349": {
   "name": "ريسيفر نينجا N73 PLUS",
@@ -32747,7 +33127,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/349.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796048680_e847aaca32.jpg"
  },
  "350": {
   "name": "ريسيفر إن إتش إي 800 SUPER",
@@ -32895,7 +33277,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/351.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796052001_7837fcc59d.webp"
  },
  "352": {
   "name": "ريسيفر مافيا X-MAX",
@@ -33036,7 +33420,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/352.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796052338_7a7dba385d.webp"
  },
  "353": {
   "name": "ريسيفر ناسا 1000",
@@ -33176,7 +33562,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/353.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796052831_680dbaccee.jpg"
  },
  "354": {
   "name": "ريسيفر ناسا 10000 PRO",
@@ -33317,7 +33705,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/354.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796053367_a4aeed1cbf.jpg"
  },
  "355": {
   "name": "ريسيفر نوفا 10000 PRO PLUS",
@@ -33458,7 +33848,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/355.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796053722_f89dcf8831.jpg"
  },
  "356": {
   "name": "ريسيفر فوكس 666",
@@ -33571,7 +33963,9 @@
     "uploaded": false,
     "status": "unavailable"
    }
-  ]
+  ],
+  "img": "images/356.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796053595_246789c3d5.jpg"
  },
  "357": {
   "name": "ريسيفر ستارنت X MAX",
@@ -33711,7 +34105,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/357.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796054385_961ae77624.png"
  },
  "358": {
   "name": "ريسيفر فور مان 999 PREMIUM",
@@ -33852,7 +34248,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/358.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796054930_973b01e7c2.jpg"
  },
  "359": {
   "name": "ريسيفر دى جى تك DT-620 HD",
@@ -33973,7 +34371,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/359.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796055258_ce88a29d8b.jpg"
  },
  "360": {
   "name": "ريسيفر كينج ستار 999 V6",
@@ -34255,7 +34655,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/361.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796055783_dd472fc14a.webp"
  },
  "362": {
   "name": "ريسيفر هوكس 555 Light",
@@ -34396,7 +34798,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/362.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796056165_d96db7d27e.webp"
  },
  "363": {
   "name": "ريسيفر هوكس 555 Blutooth",
@@ -34536,7 +34940,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/363.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796056582_28c854aac1.webp"
  },
  "364": {
   "name": "ريسيفر سكاى لاين LINE MINI HD-222 IV",
@@ -34676,7 +35082,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/364.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796057117_c67601d6e7.jpg"
  },
  "365": {
   "name": "ريسيفر إن إتش إي N3 MINI +",
@@ -34825,7 +35233,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/366.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796057541_d1ff985a8a.webp"
  },
  "367": {
   "name": "ريسيفر ستار لينك x1",
@@ -34965,7 +35375,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/367.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796057602_3dd58f1d53.jpg"
  },
  "368": {
   "name": "ريسيفر ستار جولد SG-710HD MINI",
@@ -35130,7 +35542,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/371.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796059914_ab3cdf5f52.jpg"
  },
  "372": {
   "name": "ريسيفر فوكس سات FOX STAR 999",
@@ -35270,7 +35684,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/372.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796060463_b31314d0f7.jpg"
  },
  "373": {
   "name": "ريسيفر هوكس 555 MINI 1USB",
@@ -35410,7 +35826,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/373.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796060721_b4a8ba54ab.png"
  },
  "374": {
   "name": "ريسيفر ترومان TM-X1 PLUS",
@@ -35550,7 +35968,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/374.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796060764_70146889c7.jpg"
  },
  "375": {
   "name": "ريسيفر سيناتور 333 PLUS",
@@ -35664,7 +36084,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/375.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796061350_85aaa99467.jpg"
  },
  "376": {
   "name": "ريسيفر ترومان TM 555 PLUS MINI",
@@ -35960,7 +36382,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/379.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796063815_83752ee9d6.jpg"
  },
  "380": {
   "name": "ريسيفر فورتيك ستار FORTEC 888 Plus",
@@ -36100,7 +36524,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/380.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796064732_513cb04c24.png"
  },
  "381": {
   "name": "ريسيفر هيد HE@D HD V4 M",
@@ -36353,7 +36779,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/383.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796066612_2e9fbcb1dc.jpg"
  },
  "384": {
   "name": "ريسيفر سمارت سات 999الاسود",
@@ -36493,7 +36921,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/384.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796067416_73124f0db3.jpg"
  },
  "385": {
   "name": "ريسيفر ستارنت gold",
@@ -36614,7 +37044,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/385.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796068666_d9e6676d95.jpg"
  },
  "386": {
   "name": "ريسيفر نوفا X7",
@@ -36754,7 +37186,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/386.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796069081_6d3d7e71d5.jpg"
  },
  "387": {
   "name": "ريسيفر نوفا N300",
@@ -36894,7 +37328,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/387.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796069611_87699c50f2.jpg"
  },
  "388": {
   "name": "ريسيفر ستار لينك الاحمر",
@@ -37057,7 +37493,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/391.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796070773_92a85fbcf7.png"
  },
  "392": {
   "name": "ريسيفر تايجر ag QR2",
@@ -37207,7 +37645,9 @@
     "status": "ok",
     "tag": "chip"
    }
-  ]
+  ],
+  "img": "images/392.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796071475_59e839908d.jpg"
  },
  "393": {
   "name": "ريسيفر تايجر ag QR3",
@@ -37357,7 +37797,9 @@
     "status": "ok",
     "tag": "chip"
    }
-  ]
+  ],
+  "img": "images/393.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796072359_71fd1f543d.jpg"
  },
  "394": {
   "name": "ريسيفر ترومان TM-9090 OPTION",
@@ -37506,7 +37948,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/395.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796073764_4641047bd2.jpg"
  },
  "396": {
   "name": "ريسيفر ريال مان 888 SUNPLUS",
@@ -37646,7 +38090,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/396.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796074239_ecf01e1fbb.jpg"
  },
  "397": {
   "name": "ريسيفر ترومان TM-1010",
@@ -37786,7 +38232,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/397.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796075424_1980dd8300.jpg"
  },
  "398": {
   "name": "ريسيفر ماستر 2000",
@@ -37926,7 +38374,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/398.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796080606_136e2e1a19.png"
  },
  "399": {
   "name": "ريسيفر فيوتشر F5",
@@ -38066,7 +38516,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/399.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796118143_6b8d5c43ad.jpg"
  },
  "400": {
   "name": "ريسيفر ماتريكس co- Z1+",
@@ -38186,7 +38638,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/401.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796121661_b6b0945357.jpg"
  },
  "402": {
   "name": "ريسيفر سترونج SRT-4622XII",
@@ -38334,7 +38788,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/403.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796122606_8756b838ad.jpg"
  },
  "404": {
   "name": "ريسيفر كيوماكس H2 XRD",
@@ -38399,7 +38855,9 @@
     "status": "suspicious",
     "tag": "flash"
    }
-  ]
+  ],
+  "img": "images/404.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796122834_c0fe493e1f.jpg"
  },
  "405": {
   "name": "ريسيفر ايكون i-1080hdmi-n",
@@ -38520,7 +38978,9 @@
     "uploaded": false,
     "status": "unavailable"
    }
-  ]
+  ],
+  "img": "images/406.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796124790_a2a0ebad79.webp"
  },
  "407": {
   "name": "ريسيفر ميجا سات ME-MEX 999 الأزرق",
@@ -38676,7 +39136,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/409.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796126617_44db1c5fa9.webp"
  },
  "410": {
   "name": "ريسيفر توب تن 888 G3",
@@ -38816,7 +39278,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/410.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796126885_a02725d8a7.webp"
  },
  "411": {
   "name": "ريسيفر جوست TRAIN 777",
@@ -38956,7 +39420,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/411.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796127319_bec6518089.jpg"
  },
  "412": {
   "name": "ريسيفر سوبر إكس SUPER DRAGON 6666 V1",
@@ -39097,7 +39563,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/412.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796128065_e2b073ddf6.jpg"
  },
  "413": {
   "name": "ريسيفر سوبر ماكس الأزرق",
@@ -39237,7 +39705,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/413.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796128402_1bac837382.webp"
  },
  "414": {
   "name": "ريسيفر سبايدر 777",
@@ -39377,7 +39847,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/414.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796128973_a5ebccab69.jpg"
  },
  "415": {
   "name": "ريسيفر شارب ستار SHARK SAT 999",
@@ -39517,7 +39989,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/415.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796129683_46e3c91e04.jpg"
  },
  "416": {
   "name": "ريسيفر شارب ستار SHARP SAT 999 S",
@@ -39657,7 +40131,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/416.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796130128_5e6b13e66e.webp"
  },
  "417": {
   "name": "ريسيفر ريال مان RELAX 999 PLUS",
@@ -39797,7 +40273,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/417.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796130637_9f28f04113.webp"
  },
  "418": {
   "name": "ريسيفر فري سات RIO 999",
@@ -39937,7 +40415,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/418.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796132070_70aa51a0f6.webp"
  },
  "419": {
   "name": "ريسيفر فور مان 111",
@@ -40003,7 +40483,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/419.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796134629_6670d07065.jpg"
  },
  "420": {
   "name": "ريسيفر استرا 10700M1 HD MINI",
@@ -40068,7 +40550,9 @@
     "status": "suspicious",
     "tag": "flash"
    }
-  ]
+  ],
+  "img": "images/420.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796136591_7aa181fa5e.jpg"
  },
  "421": {
   "name": "ريسيفر بلو ستار 7700",
@@ -40224,7 +40708,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/423.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796141286_a0da12dab3.jpg"
  },
  "424": {
   "name": "ريسيفر افاتار 111 HD Mini",
@@ -40364,7 +40850,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/424.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796142314_1d40826ec4.png"
  },
  "425": {
   "name": "ريسيفر سناب SAT",
@@ -40504,7 +40992,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/425.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796142813_2e17d8bade.jpg"
  },
  "426": {
   "name": "ريسيفر فورتيك ستار 777",
@@ -40644,7 +41134,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/426.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796143883_4e04d71190.jpg"
  },
  "427": {
   "name": "ريسيفر نور سات 666",
@@ -40758,7 +41250,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/427.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796144070_9f77d9c6d0.jpg"
  },
  "428": {
   "name": "ريسيفر فانتوم 777",
@@ -40898,7 +41392,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/428.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796144239_57e55d7e6c.jpg"
  },
  "429": {
   "name": "ريسيفر جالاكسي 2025 HD",
@@ -41038,7 +41534,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/429.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796144766_5050792019.jpg"
  },
  "430": {
   "name": "ريسيفر هيوماكس IR-FREE HD",
@@ -41186,7 +41684,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/431.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796146466_5b6c9aa9b2.jpg"
  },
  "432": {
   "name": "ريسيفر ريال مان real man free RM -1611",
@@ -41326,7 +41826,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/432.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796146982_262efa5e18.jpg"
  },
  "433": {
   "name": "ريسيفر جوست WHITE",
@@ -41466,7 +41968,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/433.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796147646_8259751c58.jpg"
  },
  "434": {
   "name": "ريسيفر براكسيس Q7 معالج TV",
@@ -41606,7 +42110,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/434.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796147689_4a7d2fd554.webp"
  },
  "435": {
   "name": "ريسيفر براكسيس Q7 معالج 1506T",
@@ -41746,7 +42252,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/435.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796148166_fa12d1e25d.jpg"
  },
  "436": {
   "name": "ريسيفر مافيا mivion MV-C1",
@@ -41909,7 +42417,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/436.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796148628_573426a4c2.jpg"
  },
  "437": {
   "name": "ريسيفر هيوماكس f1-mini/me",
@@ -42057,7 +42567,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/438.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796148793_a904a5891d.webp"
  },
  "439": {
   "name": "ريسيفر نكست 999 HD",
@@ -42299,7 +42811,9 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/440.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796149589_86697c9c9e.jpg"
  },
  "441": {
   "name": "ريسيفر نكست 8000",
@@ -42439,7 +42953,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/441.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796149813_71416bb110.jpg"
  },
  "442": {
   "name": "ريسيفر براكسيس x6",
@@ -42490,7 +43006,9 @@
     "sha": "a6e1f798768b6499e34626e7379db4d2edeac29fce2159cc0b780a5dac8f6803",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/444.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796150327_4c285c1e33.jpg"
  },
  "445": {
   "name": "ريسيفر فري سات sr2525",
@@ -42662,7 +43180,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/449.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796151972_68c46a1c4f.jpg"
  },
  "450": {
   "name": "ريسيفر كيوماكس stick classic",
@@ -42802,7 +43322,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/450.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796152609_4a4d139ae1.jpg"
  },
  "451": {
   "name": "ريسيفر كيوماكس MST-999 H2 MINI PLUS",
@@ -42951,7 +43473,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/452.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796152941_52fae24494.jpg"
  },
  "453": {
   "name": "ريسيفر كيماكس R2",
@@ -43099,7 +43623,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/454.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796153647_4029f8a4c4.jpg"
  },
  "455": {
   "name": "ريسيفر فري سات MAJESTIC X2 فانيلا",
@@ -43255,7 +43781,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/457.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796154250_b3cda94732.webp"
  },
  "458": {
   "name": "ريسيفر فيجو shahed sat",
@@ -43395,7 +43923,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/458.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796154560_b0dbf154bd.jpg"
  },
  "459": {
   "name": "ريسيفر فوريفر 999 TV الابيض",
@@ -43535,7 +44065,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/459.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796155047_5182a67444.webp"
  },
  "460": {
   "name": "ريسيفر فوريفر الأسود",
@@ -43675,7 +44207,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/460.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796155367_8a7ee2ef99.png"
  },
  "461": {
   "name": "ريسيفر ون شوت G6",
@@ -43823,7 +44357,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/462.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796156326_ff34e4922a.jpg"
  },
  "463": {
   "name": "ريسيفر فوكس سات X4 الأبيض معالج HV",
@@ -43964,7 +44500,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/463.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796156761_ad2938a973.jpg"
  },
  "464": {
   "name": "ريسيفر سمارت سات 444",
@@ -44104,7 +44642,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/464.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796156941_2bebf11a75.jpg"
  },
  "465": {
   "name": "ريسيفر فري سات FRESH",
@@ -44244,7 +44784,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/465.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796157197_330838a28f.jpg"
  },
  "466": {
   "name": "ريسيفر أوميجا كلاسيك 15",
@@ -44384,7 +44926,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/466.webp",
+  "img_src": "https://prod-fastly.rayashop.com/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/w/l/wlhslixtdwvgyz59ho00_pi3hyonazxhsgpxs.jpg"
  },
  "467": {
   "name": "ريسيفر ون شوت S6",
@@ -44524,7 +45068,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/467.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796157774_be906682bc.webp"
  },
  "468": {
   "name": "ريسيفر ون شوت S6 PLUS معالج HV",
@@ -44664,7 +45210,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/468.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796158128_ef21169fe9.webp"
  },
  "469": {
   "name": "ريسيفر اوميجا CLASSIC 15 X1",
@@ -44804,7 +45352,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/469.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796158498_0cb136edc9.webp"
  },
  "470": {
   "name": "ريسيفر أوبن بوكس HD-222 PLUS",
@@ -44944,7 +45494,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/470.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796158944_fdcb53d857.webp"
  },
  "471": {
   "name": "ريسيفر كينج ستار 999 V5",
@@ -45092,7 +45644,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/472.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796161344_14670d7c43.jpg"
  },
  "473": {
   "name": "ريسيفر ستار اكس 666",
@@ -45372,7 +45926,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/474.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796168884_bda8bf7d64.jpg"
  },
  "475": {
   "name": "ريسيفر لينستار LS1",
@@ -45512,7 +46068,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/475.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796171620_e5ab086af5.png"
  },
  "476": {
   "name": "ريسيفر ليونز N95",
@@ -45652,7 +46210,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/476.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796172328_30d20cb58a.webp"
  },
  "477": {
   "name": "ريسيفر ليونز N100",
@@ -45792,7 +46352,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/477.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796172747_02c096a5ee.jpg"
  },
  "478": {
   "name": "ريسيفر سكاي ACTION 50z",
@@ -45940,7 +46502,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/479.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796179553_445ee05a19.png"
  },
  "480": {
   "name": "ريسيفر فري سات LORD 999 الابيض معالج 2507L",
@@ -46080,7 +46644,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/480.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796180142_adfd97c691.jpg"
  },
  "481": {
   "name": "ريسيفر ديسكفرى DR-555HD X8 MAX",
@@ -46220,7 +46786,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/481.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796180469_64dd8cc3db.webp"
  },
  "482": {
   "name": "ريسيفر فري سات DIRECT C2",
@@ -46360,7 +46928,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/482.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796180708_26b0d973ea.webp"
  },
  "483": {
   "name": "ريسيفر دانسات GENERAL DAN GD66R",
@@ -46395,7 +46965,9 @@
     "sha": "a6e1f798768b6499e34626e7379db4d2edeac29fce2159cc0b780a5dac8f6803",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/483.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796181665_41c2c8b5a7.jpg"
  },
  "484": {
   "name": "ريسيفر دايموند TURBO5",
@@ -46543,7 +47115,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/485.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796181990_aa7757a750.webp"
  },
  "486": {
   "name": "ريسيفر سترونج GW- GW7 معالج 1506T",
@@ -46683,7 +47257,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/486.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796182450_57d405de67.webp"
  },
  "487": {
   "name": "ريسيفر جوست الابيض",
@@ -46823,7 +47399,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/487.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796182844_0883dc5f05.jpg"
  },
  "488": {
   "name": "ريسيفر هيرو H-666",
@@ -46963,7 +47541,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/488.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796183328_a30c2a9b65.jpg"
  },
  "489": {
   "name": "ريسيفر ماك 777",
@@ -47103,7 +47683,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/489.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796189740_a445124b05.jpg"
  },
  "490": {
   "name": "ريسيفر سترونج SRT- 4622X",
@@ -47225,7 +47807,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/491.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796191467_c54638e1d2.jpg"
  },
  "492": {
   "name": "ريسيفر هيوماكس IR-TWIN",
@@ -47513,7 +48097,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/494.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796202117_0191fe925a.jpg"
  },
  "495": {
   "name": "ريسيفر جولد D4",
@@ -47652,7 +48238,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/495.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796203532_9b23c31957.jpg"
  },
  "496": {
   "name": "ريسيفر ستارنت Forever Lite V2",
@@ -47816,7 +48404,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/499.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796207990_0dd8b556e4.jpg"
  },
  "500": {
   "name": "ريسيفر ميديا ستار Media Sat AHZ",
@@ -47956,7 +48546,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/500.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796208583_79784ba413.jpg"
  },
  "501": {
   "name": "ريسيفر نيو ستار 555",
@@ -48097,7 +48689,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/501.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796209055_a44fddad58.jpg"
  },
  "502": {
   "name": "ريسيفر سوبر دراجون 6666 V1",
@@ -48238,7 +48832,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/502.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796209654_1555209afb.jpg"
  },
  "503": {
   "name": "ريسيفر ستار لايف STARLIVE W1 Plus",
@@ -48379,7 +48975,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/503.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796210602_51c461d8f1.jpg"
  },
  "504": {
   "name": "ريسيفر ألفا جولد اللبنى",
@@ -48492,7 +49090,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/504.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796210224_e1857f5097.jpg"
  },
  "505": {
   "name": "ريسيفر ماج سات sy-600hd",
@@ -48605,7 +49205,9 @@
     "uploaded": false,
     "status": "unavailable"
    }
-  ]
+  ],
+  "img": "images/505.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796209817_14e5f29edc.jpg"
  },
  "506": {
   "name": "ريسيفر ستار ماجيك hd 777 mini",
@@ -48719,7 +49321,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/506.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796211227_a5dc85acd8.jpg"
  },
  "507": {
   "name": "ريسيفر كينج ستار King srar 9900 V5",
@@ -48860,7 +49464,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/507.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796211415_d11045c2ec.jpg"
  },
  "508": {
   "name": "ريسيفر كينج ستار 888",
@@ -48974,7 +49580,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/508.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796212500_9278d9cafa.jpg"
  },
  "509": {
   "name": "ريسيفر هاى ميكس 999",
@@ -49086,7 +49694,9 @@
     "uploaded": false,
     "status": "unavailable"
    }
-  ]
+  ],
+  "img": "images/509.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796214632_14925a927e.jpg"
  },
  "510": {
   "name": "ريسيفر ستارسات sr-2030hd mini",
@@ -49234,7 +49844,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/511.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796221123_75cda110ad.jpg"
  },
  "512": {
   "name": "ريسيفر فيجو X PLUS لون سماوي معالج 2507L",
@@ -49374,7 +49986,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/512.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796221696_2d279c03f5.jpg"
  },
  "513": {
   "name": "ريسيفر اكس ماكس 999",
@@ -49654,7 +50268,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/514.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796223327_864fb64461.png"
  },
  "515": {
   "name": "ريسيفر سفن ستارز 777 PRO",
@@ -49795,7 +50411,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/515.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796223973_c25bb502fe.jpg"
  },
  "516": {
   "name": "ريسيفر 9 ستارز X2",
@@ -49935,7 +50553,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/516.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796225044_267dc36451.png"
  },
  "517": {
   "name": "ريسيفر فور مان 4MAN معالج TV",
@@ -50075,7 +50695,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/517.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796225635_01d7204cbb.jpg"
  },
  "518": {
   "name": "ريسيفر سفن ستارز 8888 2507L الكومبو",
@@ -50205,7 +50827,9 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/520.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796227058_4aaffe9d25.jpg"
  },
  "521": {
   "name": "ريسيفر فور سات X7 معالج 2507L الكومبو",
@@ -50665,7 +51289,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/528.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796229695_6e98c70d38.jpg"
  },
  "529": {
   "name": "ريسيفر بريمو سات 9000 HD COMBO",
@@ -50820,7 +51446,9 @@
     "sha": "2454b595342ed6f996fad10ee9c7f13f2fa9157121841b3d75e5d9bea42bdb45",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/531.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796231892_dea4cb1d40.jpg"
  },
  "532": {
   "name": "ريسيفر بريفيكس 8400S",
@@ -50934,6 +51562,8 @@
     "sha": "563dc394ec8e9ae45b31406e8a4a96fba603bdf3986195545198e05ab02bd3a9",
     "status": "ok"
    }
-  ]
+  ],
+  "img": "images/532.webp",
+  "img_src": "https://masrawysat.com/uploads/receivers/images/1796232674_254a0ac566.jpg"
  }
 }
