@@ -1,0 +1,1551 @@
+{
+ "1": {
+  "name": "ريسيفر استرا 9900U HD MINI",
+  "chips": [
+   "معالج Sunplus 1506HV",
+   "+ 261"
+  ],
+  "files": [
+   {
+    "id": 308,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 98136,
+    "w": "۩◄◄ امـــــــجـــــد عــــلــــى►►۩",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 307,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 95100,
+    "w": "۩◄◄ امـــــــجـــــد عــــلــــى►►۩",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 258,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 388556,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 257,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 391648,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 256,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 387636,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 255,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 390544,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 254,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 107124,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 253,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 110308,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 252,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 106204,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 251,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 109204,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   }
+  ]
+ },
+ "2": {
+  "name": "ريسيفر كيوماكس H2 XRD PLUS",
+  "chips": [
+   "معالج GX 6605S",
+   "بوردة TG42W V0.1"
+  ],
+  "files": [
+   {
+    "id": 302,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 4194304,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 301,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 4194304,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 300,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 4194304,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 299,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 4194304,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   }
+  ]
+ },
+ "3": {
+  "name": "ريسيفر سيناتور S4040 V2",
+  "chips": [
+   "معالج GX 6605H",
+   "بوردة SN101XC",
+   "واي فاي داخلي",
+   "+ 7"
+  ],
+  "files": [
+   {
+    "id": 278,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128195,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 277,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128599,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 276,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128023,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 275,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128431,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 274,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27053,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 273,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27257,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 272,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 26901,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 271,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27088,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 212,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128396,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 211,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128806,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 210,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128240,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 209,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128644,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 208,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27246,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 207,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27447,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 206,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27098,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 205,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27290,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   }
+  ]
+ },
+ "4": {
+  "name": "ريسيفر سيناتور S3030",
+  "chips": [
+   "معالج GX 6605H",
+   "بوردة SN101DA 20200812",
+   "واي فاي داخلي",
+   "+ 7"
+  ],
+  "files": [
+   {
+    "id": 278,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128195,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 277,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128599,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 276,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128023,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 275,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128431,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 274,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27053,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 273,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27257,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 272,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 26901,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 271,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27088,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 212,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128396,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 211,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128806,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 210,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128240,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 209,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128644,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 208,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27246,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 207,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27447,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 206,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27098,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 205,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27290,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   }
+  ]
+ },
+ "5": {
+  "name": "ريسيفر سيناتور 666 PRO",
+  "chips": [
+   "معالج Sunplus 1506TV",
+   "بوردة MP1_1506TV_DSZ_V2.6//2020_10_13",
+   "واي فاي داخلي",
+   "+ 261"
+  ],
+  "files": [
+   {
+    "id": 308,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 98136,
+    "w": "۩◄◄ امـــــــجـــــد عــــلــــى►►۩",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 307,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 95100,
+    "w": "۩◄◄ امـــــــجـــــد عــــلــــى►►۩",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 258,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 388556,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 257,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 391648,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 256,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 387636,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 255,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 390544,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 254,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 107124,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 253,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 110308,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 252,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 106204,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 251,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 109204,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   }
+  ]
+ },
+ "6": {
+  "name": "ريسيفر ليفيل G9",
+  "chips": [
+   "معالج GX 6605H",
+   "واي فاي داخلي",
+   "+ 7"
+  ],
+  "files": [
+   {
+    "id": 278,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128195,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 277,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128599,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 276,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128023,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 275,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128431,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 274,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27053,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 273,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27257,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 272,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 26901,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 271,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27088,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 212,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128396,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 211,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128806,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 210,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128240,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 209,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128644,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 208,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27246,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 207,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27447,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 206,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27098,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 205,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27290,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   }
+  ]
+ },
+ "7": {
+  "name": "ريسيفر ون شوت G8W",
+  "chips": [
+   "معالج GX 6605H",
+   "بوردة SN101DA",
+   "واي فاي داخلي",
+   "+ 7"
+  ],
+  "files": [
+   {
+    "id": 278,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128195,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 277,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128599,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 276,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128023,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 275,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128431,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 274,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27053,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 273,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27257,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 272,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 26901,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 271,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27088,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 212,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128396,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 211,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128806,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 210,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128240,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 209,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128644,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 208,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27246,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 207,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27447,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 206,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27098,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 205,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27290,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   }
+  ]
+ },
+ "8": {
+  "name": "ريسيفر سيناتور ICE 300 V2",
+  "chips": [
+   "معالج GX 6605S",
+   "واي فاي داخلي"
+  ],
+  "files": [
+   {
+    "id": 226,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 84857,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 225,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 86297,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 224,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 84592,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 223,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 86023,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 222,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 24357,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 221,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 25302,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 220,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 24105,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 219,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 25046,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   }
+  ]
+ },
+ "9": {
+  "name": "ريسيفر سيناتور ICE 300",
+  "chips": [
+   "معالج GX 6605S",
+   "واي فاي داخلي"
+  ],
+  "files": [
+   {
+    "id": 226,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 84857,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 225,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 86297,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 224,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 84592,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 223,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 86023,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 222,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 24357,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 221,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 25302,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 220,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 24105,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 219,
+    "language": "ar",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 25046,
+    "w": "محمد جمال ابوداوود",
+    "d": "2026/11/29",
+    "tp": 0,
+    "uploaded": false
+   }
+  ]
+ },
+ "10": {
+  "name": "ريسيفر ستارنت FABRICA",
+  "chips": [
+   "معالج GX 6605H",
+   "واي فاي داخلي",
+   "+ 7"
+  ],
+  "files": [
+   {
+    "id": 278,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128195,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 277,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128599,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 276,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128023,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 275,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128431,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 274,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27053,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 273,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27257,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 272,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 26901,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 271,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27088,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": false
+   },
+   {
+    "id": 212,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128396,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 211,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 128806,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 210,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128240,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 209,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 128644,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 208,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27246,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 207,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 27447,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 206,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27098,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 205,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 27290,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/11/02",
+    "tp": 1,
+    "uploaded": false
+   }
+  ]
+ },
+ "11": {
+  "name": "ريسيفر ستارنت TWIN 4000 PLUS",
+  "chips": [
+   "معالج Amlogic S905 X3",
+   "واي فاي داخلي"
+  ],
+  "files": []
+ },
+ "12": {
+  "name": "ريسيفر ستارنت TENDER",
+  "chips": [
+   "معالج Sunplus 1506HV",
+   "بوردة MB35024_LY_NT_V2.0 // 2024-05-13",
+   "واي فاي داخلي",
+   "+ 261"
+  ],
+  "files": [
+   {
+    "id": 308,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 98136,
+    "w": "۩◄◄ امـــــــجـــــد عــــلــــى►►۩",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 307,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 95100,
+    "w": "۩◄◄ امـــــــجـــــد عــــلــــى►►۩",
+    "d": "2026/12/01",
+    "tp": 0,
+    "uploaded": true
+   },
+   {
+    "id": 258,
+    "language": "en",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 388556,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 257,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "motor",
+    "size": 391648,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 256,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 387636,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 255,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "motor",
+    "size": 390544,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 254,
+    "language": "en",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 107124,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 253,
+    "language": "ar",
+    "religion": "christian",
+    "sats": "nilesat",
+    "size": 110308,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 252,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 106204,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   },
+   {
+    "id": 251,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 109204,
+    "w": "م : أحمـــــد السمـــــان",
+    "d": "2026/12/01",
+    "tp": 1,
+    "uploaded": false
+   }
+  ]
+ }
+}
