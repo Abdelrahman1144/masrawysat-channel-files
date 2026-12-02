@@ -51569,8 +51569,7 @@
  "9001": {
   "name": "مونتاج - Astra 10300Z Ace",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51579,7 +51578,7 @@
     "religion": "none",
     "sats": "other",
     "size": 720912,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51593,7 +51592,7 @@
     "religion": "none",
     "sats": "other",
     "size": 720912,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51606,8 +51605,7 @@
  "9002": {
   "name": "مونتاج - ASTRA ACE",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51616,7 +51614,7 @@
     "religion": "none",
     "sats": "other",
     "size": 786448,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51630,7 +51628,7 @@
     "religion": "none",
     "sats": "other",
     "size": 786448,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51643,8 +51641,7 @@
  "9003": {
   "name": "مونتاج - HCS80011S0-B-V2",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51653,7 +51650,7 @@
     "religion": "none",
     "sats": "other",
     "size": 589840,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51667,7 +51664,7 @@
     "religion": "none",
     "sats": "other",
     "size": 589840,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51680,8 +51677,7 @@
  "9004": {
   "name": "مونتاج - HCS80011S0-B-V3",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51690,7 +51686,7 @@
     "religion": "none",
     "sats": "other",
     "size": 524304,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51704,7 +51700,7 @@
     "religion": "none",
     "sats": "other",
     "size": 524304,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51717,8 +51713,7 @@
  "9005": {
   "name": "مونتاج - HCS80011S1-A-V4_V6",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51727,7 +51722,7 @@
     "religion": "none",
     "sats": "other",
     "size": 589844,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51741,7 +51736,7 @@
     "religion": "none",
     "sats": "other",
     "size": 589844,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51754,8 +51749,7 @@
  "9006": {
   "name": "مونتاج - HCS80011S1-A-V6_M16",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51764,7 +51758,7 @@
     "religion": "none",
     "sats": "other",
     "size": 720916,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51778,7 +51772,7 @@
     "religion": "none",
     "sats": "other",
     "size": 720916,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51786,13 +51780,14 @@
     "status": "unparsed",
     "tag": "unverified"
    }
-  ]
+  ],
+  "img": "images/9006.webp",
+  "img_src": "https://www.mediafire.com/file/bnv91o0futzouo2/WhatsApp_Image_2026-07-25_at_9.28.35_PM.jpeg/file"
  },
  "9007": {
   "name": "مونتاج - HSB020",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51801,7 +51796,7 @@
     "religion": "none",
     "sats": "other",
     "size": 786444,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51815,7 +51810,7 @@
     "religion": "none",
     "sats": "other",
     "size": 786444,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51828,8 +51823,7 @@
  "9008": {
   "name": "مونتاج - K0S",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51838,7 +51832,7 @@
     "religion": "none",
     "sats": "other",
     "size": 4194304,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51852,7 +51846,7 @@
     "religion": "none",
     "sats": "other",
     "size": 4194304,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51865,8 +51859,7 @@
  "9009": {
   "name": "مونتاج - K5S",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51875,7 +51868,7 @@
     "religion": "none",
     "sats": "other",
     "size": 4194304,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51889,7 +51882,7 @@
     "religion": "none",
     "sats": "other",
     "size": 4194304,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51902,8 +51895,7 @@
  "9010": {
   "name": "مونتاج - Montage 90% (عام)",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51912,7 +51904,7 @@
     "religion": "none",
     "sats": "other",
     "size": 168584,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51926,7 +51918,7 @@
     "religion": "none",
     "sats": "other",
     "size": 176648,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51939,8 +51931,7 @@
  "9011": {
   "name": "مونتاج - SHB 1032",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51949,7 +51940,7 @@
     "religion": "none",
     "sats": "other",
     "size": 169580,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51963,7 +51954,7 @@
     "religion": "none",
     "sats": "other",
     "size": 177700,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -51976,8 +51967,7 @@
  "9012": {
   "name": "مونتاج - SHB 133",
   "chips": [
-   "معالج Montage",
-   "ملف بوردة - ميديا فاير"
+   "معالج Montage"
   ],
   "files": [
    {
@@ -51986,7 +51976,7 @@
     "religion": "none",
     "sats": "other",
     "size": 147356,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52000,7 +51990,7 @@
     "religion": "none",
     "sats": "other",
     "size": 153908,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52013,8 +52003,7 @@
  "9013": {
   "name": "مالتى ستريم 1",
   "chips": [
-   "معالج Sunplus مالتى ستريم",
-   "ميديا فاير"
+   "معالج Sunplus مالتى ستريم"
   ],
   "files": [
    {
@@ -52023,7 +52012,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 498840,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52036,7 +52025,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 521508,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52049,7 +52038,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 87648,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52062,7 +52051,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 91680,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52074,8 +52063,7 @@
  "9014": {
   "name": "مالتى ستريم 2",
   "chips": [
-   "معالج Sunplus مالتى ستريم",
-   "ميديا فاير"
+   "معالج Sunplus مالتى ستريم"
   ],
   "files": [
    {
@@ -52084,7 +52072,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 518256,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52097,7 +52085,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 541816,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52110,7 +52098,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 91080,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52123,7 +52111,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 95280,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52135,8 +52123,7 @@
  "9015": {
   "name": "مالتى ستريم 3",
   "chips": [
-   "معالج Sunplus مالتى ستريم",
-   "ميديا فاير"
+   "معالج Sunplus مالتى ستريم"
   ],
   "files": [
    {
@@ -52145,7 +52132,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 537672,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52158,7 +52145,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 562124,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52171,7 +52158,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 94512,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52184,7 +52171,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 98880,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52196,8 +52183,7 @@
  "9016": {
   "name": "مالتى ستريم 4",
   "chips": [
-   "معالج Sunplus مالتى ستريم",
-   "ميديا فاير"
+   "معالج Sunplus مالتى ستريم"
   ],
   "files": [
    {
@@ -52206,7 +52192,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 615336,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52219,7 +52205,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 643356,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52232,7 +52218,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 108240,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52245,7 +52231,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 113280,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52257,8 +52243,7 @@
  "9017": {
   "name": "فانيلا HSP V1",
   "chips": [
-   "معالج فانيلا HSP",
-   "ميديا فاير"
+   "معالج فانيلا HSP"
   ],
   "files": [
    {
@@ -52267,7 +52252,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 456536,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52280,7 +52265,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 477284,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52293,7 +52278,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 80204,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52306,7 +52291,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 83900,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52318,8 +52303,7 @@
  "9018": {
   "name": "فانيلا HSP V2",
   "chips": [
-   "معالج فانيلا HSP",
-   "ميديا فاير"
+   "معالج فانيلا HSP"
   ],
   "files": [
    {
@@ -52328,7 +52312,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 475952,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52341,7 +52325,7 @@
     "religion": "none",
     "sats": "motor",
     "size": 497592,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52354,7 +52338,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 83636,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
@@ -52367,7 +52351,7 @@
     "religion": "none",
     "sats": "nilesat",
     "size": 87500,
-    "w": "ميديا فاير",
+    "w": "",
     "d": "2026/12/02",
     "tp": 0,
     "uploaded": true,
