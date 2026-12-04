@@ -53316,6 +53316,265 @@
     "sha": "74a5a8158a56bd72379d9a030ad4d6ed29a4e065d372395e911914c8dcbf789d",
     "status": "unparsed",
     "tag": "unverified"
+   },
+   {
+    "id": 90074,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 306176,
+    "w": "",
+    "d": "2024/09/01",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "1de1827ba7fafe90a009b93d9c35f5d094512d757769818ce3ccf891818c8a91",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9033": {
+  "name": "ريسيفر ايكون اوركا 4K",
+  "chips": [
+   "أندرويد 4K",
+   "سيرفر أوركا",
+   "ملف NSVC"
+  ],
+  "files": [
+   {
+    "id": 90075,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 730112,
+    "w": "",
+    "d": "2026/08/29",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "2237c2d9b09a6188801a8fb0a175e3c2d41ead06e0a342a8b759bff02d3069b7",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90076,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 721920,
+    "w": "",
+    "d": "2026/04/13",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "4c4f6950377109518a7a704024934ff7d700ea127146a5a89bdfee0f1117bb63",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9034": {
+  "name": "ريسيفر ايكون فيدا 4K",
+  "chips": [
+   "معالج Amlogic S905 X3",
+   "أندرويد 4K",
+   "ملف DB (SQLite)"
+  ],
+  "files": [
+   {
+    "id": 90077,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 1777664,
+    "w": "",
+    "d": "2026/03/13",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "b6c5557fcd766157da80b06e5dc940c912bb08432192b4e67f8aaa5c2976d5d2",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9035": {
+  "name": "ريسيفر ايكون فوج ماكس mini HD",
+  "chips": [
+   "Mini HD",
+   "ملف BIN (Sunplus)"
+  ],
+  "files": [
+   {
+    "id": 90078,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 130996,
+    "w": "",
+    "d": "2025/11/06",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "71cc4d1a49184c58a1b06737d2c3a8abe3bd0d4c6af7b35baefb4ad786861729",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9036": {
+  "name": "ريسيفر ايكون i-130 (i30)",
+  "chips": [
+   "معالج Sunplus",
+   "ملف SERVICE"
+  ],
+  "files": [
+   {
+    "id": 90079,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 344096,
+    "w": "",
+    "d": "2024/11/08",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "449612fddde7a9b0e25e4e66f1b1f2f547ba9e67f88ed093dd5fdc843f1f5c98",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9037": {
+  "name": "ريسيفر ايكون تريو (treo)",
+  "chips": [
+   "ملف SDX (JSON)"
+  ],
+  "files": [
+   {
+    "id": 90080,
+    "language": "ar",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 3420671,
+    "w": "",
+    "d": "2025/04/01",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "c099ee0e7b944cd3447995861a00e3cd37f127ae2686df531986df89d02509d3",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9038": {
+  "name": "ريسيفر ايكون T8",
+  "chips": [
+   "معالج GX",
+   "ملف DB (GX)"
+  ],
+  "files": [
+   {
+    "id": 90081,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 58828,
+    "w": "",
+    "d": "2024/06/08",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "35f26d8e4a3e95241929c90312364600d38ebaff2de0890a36494ae00c180786",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9039": {
+  "name": "ريسيفر ايكون F4 mini HD",
+  "chips": [
+   "Mini HD",
+   "ملف DBM (Sunplus)"
+  ],
+  "files": [
+   {
+    "id": 90082,
+    "language": "en",
+    "religion": "islamic",
+    "sats": "nilesat",
+    "size": 785260,
+    "w": "",
+    "d": "2025/05/24",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "26983130c3eacc97ed14f947b42f51748e5bde80b746ad102cc6b085e09531ee",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9040": {
+  "name": "ريسيفر ايكون 1080 HD mini",
+  "chips": [
+   "Mini HD",
+   "ملف DBN (Novatek)"
+  ],
+  "files": [
+   {
+    "id": 90083,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 458836,
+    "w": "",
+    "d": "2023/11/12",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "0e2fe0c756a2de5e9603c6a72f55112deebdf79aba3260f851c2c96273c176ed",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9041": {
+  "name": "ريسيفر ايكون I-1080HDmini F3",
+  "chips": [
+   "Mini HD",
+   "ملف DBM (Sunplus)"
+  ],
+  "files": [
+   {
+    "id": 90084,
+    "language": "en",
+    "religion": "none",
+    "sats": "nilesat",
+    "size": 785260,
+    "w": "",
+    "d": "2022/06/06",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "412da49e04435fa4b289a9b361bedfe3dbedab57a4119cc02d623ef60c5f2d89",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
+ },
+ "9042": {
+  "name": "ملفات قنوات عامة لكل أجهزة الايكون",
+  "chips": [
+   "لكل أجهزة الايكون",
+   "ملف NSVC"
+  ],
+  "files": [
+   {
+    "id": 90085,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 1214464,
+    "w": "",
+    "d": "2025/02/21",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "ff2baca8a5fba194e7d220f8eab25d81494a9e184e5ab05bff0f6bc04fc77be7",
+    "status": "unparsed",
+    "tag": "unverified"
    }
   ]
  }
