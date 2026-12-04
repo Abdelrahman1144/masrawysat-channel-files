@@ -6,10 +6,10 @@
 
 *Ready-made receiver channel files used by the Channel Editor app, with a check result and checksums for every file.*
 
-![189 files](https://img.shields.io/badge/189%20files?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
-![no app](https://img.shields.io/badge/no%20app?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
-![data only](https://img.shields.io/badge/data%20only?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
-![license All Rights Reserved](https://img.shields.io/badge/license-All%20Rights%20Reserved?style=for-the-badge&labelColor=4C1D95&color=6D28D9)
+![files 189](https://img.shields.io/badge/files-189-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
+![no app](https://img.shields.io/badge/no%20app-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
+![data only](https://img.shields.io/badge/data%20only-8B5CF6?style=for-the-badge&labelColor=4C1D95&color=8B5CF6)
+![license All Rights Reserved](https://img.shields.io/badge/license-All%20Rights%20Reserved-6D28D9?style=for-the-badge&labelColor=4C1D95&color=6D28D9)
 
 [🎯 إيه هو المستودع](#s1) · [🗂️ الملفات](#s2) · [✅ الفحص](#s3) · [📥 التحميل](#s4) · [✨ المزايا الكاملة بالعربية](#s5) · [✨ Full features in English](#s6) · [🧩 البناء من المصدر](#s7) · [👨‍💻 المطور](#s8)
 
