@@ -53577,5 +53577,54 @@
     "tag": "unverified"
    }
   ]
+ },
+ "9043": {
+  "name": "ريسيفر ايكون T20 / T32 — دامب فلاش كامل",
+  "chips": [
+   "ICON T20",
+   "ICON T32",
+   "نسخة فلاش كاملة، مش ملف قنوات",
+   "4 ميجا — ما تتحمّلش على موديل تاني"
+  ],
+  "files": [
+   {
+    "id": 90086,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "",
+    "d": "2026/11/22",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "16002d7205bccf9670b6257e86741acfee0c0d0738620f5931cb7b0a12cd6888",
+    "status": "unparsed",
+    "tag": "flash"
+   }
+  ]
+ },
+ "9044": {
+  "name": "ريسيفر ايكون T38 — دامب فلاش كامل",
+  "chips": [
+   "ICON T38",
+   "نسخة فلاش كاملة، مش ملف قنوات",
+   "4 ميجا — ما تتحمّلش على موديل تاني"
+  ],
+  "files": [
+   {
+    "id": 90087,
+    "language": "ar",
+    "religion": "none",
+    "sats": "other",
+    "size": 4194304,
+    "w": "",
+    "d": "2023/01/17",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "0df3dc4e0c8b7755f8c28dbfac4e92c55c9556007928bfc8d03bf22b5e509fd5",
+    "status": "unparsed",
+    "tag": "flash"
+   }
+  ]
  }
 }
