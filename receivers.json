@@ -53277,8 +53277,7 @@
     "tp": 0,
     "uploaded": true,
     "sha": "5d5ad11bdf6e2b7934e32168c1faca40407448a5710523a4e207193451084a9a",
-    "status": "unparsed",
-    "tag": "unverified"
+    "status": "ok"
    },
    {
     "id": 90072,
@@ -53291,8 +53290,7 @@
     "tp": 0,
     "uploaded": true,
     "sha": "f3f2b300619d27c242a04b87d0d747bc44d0c461f0ee27416cd1920ac9999d6a",
-    "status": "unparsed",
-    "tag": "unverified"
+    "status": "ok"
    }
   ]
  }
