@@ -53293,5 +53293,30 @@
     "status": "ok"
    }
   ]
+ },
+ "9032": {
+  "name": "ريسيفر ايكون ايرون برو (Icone Iron Pro)",
+  "chips": [
+   "معالج HiSilicon 3798MV200",
+   "أندرويد 4K",
+   "رام 2 جيجا / ذاكرة 16 جيجا",
+   "يعمل على ايرون العادى والبلص والويجو"
+  ],
+  "files": [
+   {
+    "id": 90073,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 922624,
+    "w": "",
+    "d": "2026/11/14",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "74a5a8158a56bd72379d9a030ad4d6ed29a4e065d372395e911914c8dcbf789d",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
  }
 }
