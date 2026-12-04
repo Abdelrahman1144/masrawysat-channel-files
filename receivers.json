@@ -53256,5 +53256,44 @@
     "tag": "unverified"
    }
   ]
+ },
+ "9031": {
+  "name": "ريسيفر سكوب انفينيتي (G-Infinity)",
+  "chips": [
+   "معالج GX6607 H2",
+   "رام 2 جيجا",
+   "فلاش 128 ميجا",
+   "خاصية Chmax"
+  ],
+  "files": [
+   {
+    "id": 90071,
+    "language": "ar",
+    "religion": "none",
+    "sats": "motor",
+    "size": 3083184,
+    "w": "",
+    "d": "2026/11/01",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "5d5ad11bdf6e2b7934e32168c1faca40407448a5710523a4e207193451084a9a",
+    "status": "unparsed",
+    "tag": "unverified"
+   },
+   {
+    "id": 90072,
+    "language": "en",
+    "religion": "none",
+    "sats": "motor",
+    "size": 3068340,
+    "w": "",
+    "d": "2026/11/01",
+    "tp": 0,
+    "uploaded": true,
+    "sha": "f3f2b300619d27c242a04b87d0d747bc44d0c461f0ee27416cd1920ac9999d6a",
+    "status": "unparsed",
+    "tag": "unverified"
+   }
+  ]
  }
 }
